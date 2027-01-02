@@ -18,7 +18,7 @@
     }
   ],
   "defaultLeague": "Covens",
-  "fetchedAt": "2027-01-02T07:36:04.172Z",
+  "fetchedAt": "2027-01-02T14:57:26.718Z",
   "data": {
     "Covens": {
       "source": "exchange",
@@ -26,1072 +26,1072 @@
         {
           "id": "accelerating-catalyst",
           "name": "Accelerating Catalyst",
-          "value": 0.708,
+          "value": 0.9677,
           "unit": "chaos",
-          "changePct": 133.1,
-          "volume": 13.33,
+          "changePct": -5.4,
+          "volume": 20,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1NwZWVkTW9kaWZpZXJDYXRhbHlzdCIsInNjYWxlIjoxfV0/6493f34e78/SpeedModifierCatalyst.png",
-          "divineValue": 0.003487684729064039
+          "divineValue": 0.004783489866534849
         },
         {
           "id": "chaos",
           "name": "Chaos Orb",
           "value": 1,
           "unit": "chaos",
-          "changePct": 3.72,
-          "volume": 497722,
+          "changePct": 4.77,
+          "volume": 536450,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
-          "divineValue": 0.0049261083743842365
+          "divineValue": 0.004943153732081067
         },
         {
           "id": "blessed",
           "name": "Blessed Orb",
-          "value": 0.1655,
+          "value": 0.08846,
           "unit": "chaos",
-          "changePct": 65.41,
-          "volume": 80,
+          "changePct": -1.08,
+          "volume": 43.17,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXBsaWNpdE1vZCIsInNjYWxlIjoxfV0/48e700cc20/CurrencyImplicitMod.png",
-          "divineValue": 0.0008152709359605911
-        },
-        {
-          "id": "abrasive-catalyst",
-          "name": "Abrasive Catalyst",
-          "value": 0.3828,
-          "unit": "chaos",
-          "changePct": -8.44,
-          "volume": 138.8,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0FicmFzaXZlQ2F0YWx5c3QiLCJzY2FsZSI6MX1d/aca49c3cc0/AbrasiveCatalyst.png",
-          "divineValue": 0.0018857142857142855
-        },
-        {
-          "id": "alch",
-          "name": "Orb of Alchemy",
-          "value": 0.07438,
-          "unit": "chaos",
-          "changePct": -34.78,
-          "volume": 2322,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwic2NhbGUiOjF9XQ/0c72cd1d44/CurrencyUpgradeToRare.png",
-          "divineValue": 0.0003664039408866995
-        },
-        {
-          "id": "alt",
-          "name": "Orb of Alteration",
-          "value": 0.07008,
-          "unit": "chaos",
-          "changePct": -18.17,
-          "volume": 2046,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInNjYWxlIjoxfV0/6308fc8ca2/CurrencyRerollMagic.png",
-          "divineValue": 0.0003452216748768473
-        },
-        {
-          "id": "ancient-orb",
-          "name": "Ancient Orb",
-          "value": 8.76,
-          "unit": "chaos",
-          "changePct": -7.54,
-          "volume": 15358,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInNjYWxlIjoxfV0/83015d0dc9/AncientOrb.png",
-          "divineValue": 0.04315270935960591
-        },
-        {
-          "id": "annul",
-          "name": "Orb of Annulment",
-          "value": 7.91,
-          "unit": "chaos",
-          "changePct": -22.43,
-          "volume": 6732,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwic2NhbGUiOjF9XQ/0858a418ac/AnnullOrb.png",
-          "divineValue": 0.03896551724137931
-        },
-        {
-          "id": "aug",
-          "name": "Orb of Augmentation",
-          "value": 0.1336,
-          "unit": "chaos",
-          "changePct": -32.34,
-          "volume": 734,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwic2NhbGUiOjF9XQ/d879c15321/CurrencyAddModToMagic.png",
-          "divineValue": 0.0006581280788177339
-        },
-        {
-          "id": "awakeners-orb",
-          "name": "Awakener's Orb",
-          "value": 578.2,
-          "unit": "chaos",
-          "changePct": 5.3,
-          "volume": 3180,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVHJhbnNmZXJPcmIiLCJzY2FsZSI6MX1d/f3b1c1566f/TransferOrb.png",
-          "divineValue": 2.8482758620689657
-        },
-        {
-          "id": "bauble",
-          "name": "Glassblower's Bauble",
-          "value": 0.6057,
-          "unit": "chaos",
-          "changePct": 23.58,
-          "volume": 544.8,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJzY2FsZSI6MX1d/59e57027e5/CurrencyFlaskQuality.png",
-          "divineValue": 0.002983743842364532
-        },
-        {
-          "id": "chance",
-          "name": "Orb of Chance",
-          "value": 0.4277,
-          "unit": "chaos",
-          "changePct": -33.89,
-          "volume": 131.2,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJzY2FsZSI6MX1d/a3f9bf0917/CurrencyUpgradeRandomly.png",
-          "divineValue": 0.002106896551724138
+          "divineValue": 0.00043727137913989123
         },
         {
           "id": "divine",
           "name": "Divine Orb",
-          "value": 203,
+          "value": 202.3,
           "unit": "chaos",
-          "changePct": -3.59,
-          "volume": 497722,
+          "changePct": -4.55,
+          "volume": 536450,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
           "divineValue": 1
         },
         {
+          "id": "abrasive-catalyst",
+          "name": "Abrasive Catalyst",
+          "value": 0.3038,
+          "unit": "chaos",
+          "changePct": -11.49,
+          "volume": 46.83,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0FicmFzaXZlQ2F0YWx5c3QiLCJzY2FsZSI6MX1d/aca49c3cc0/AbrasiveCatalyst.png",
+          "divineValue": 0.0015017301038062283
+        },
+        {
+          "id": "alch",
+          "name": "Orb of Alchemy",
+          "value": 0.07308,
+          "unit": "chaos",
+          "changePct": -60.01,
+          "volume": 1901,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwic2NhbGUiOjF9XQ/0c72cd1d44/CurrencyUpgradeToRare.png",
+          "divineValue": 0.00036124567474048446
+        },
+        {
+          "id": "alt",
+          "name": "Orb of Alteration",
+          "value": 0.06891,
+          "unit": "chaos",
+          "changePct": -34.38,
+          "volume": 3205,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInNjYWxlIjoxfV0/6308fc8ca2/CurrencyRerollMagic.png",
+          "divineValue": 0.00034063272367770636
+        },
+        {
+          "id": "ancient-orb",
+          "name": "Ancient Orb",
+          "value": 9.06,
+          "unit": "chaos",
+          "changePct": -7.8,
+          "volume": 23057,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInNjYWxlIjoxfV0/83015d0dc9/AncientOrb.png",
+          "divineValue": 0.04478497281265447
+        },
+        {
+          "id": "annul",
+          "name": "Orb of Annulment",
+          "value": 8.53,
+          "unit": "chaos",
+          "changePct": -21.06,
+          "volume": 8427,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwic2NhbGUiOjF9XQ/0858a418ac/AnnullOrb.png",
+          "divineValue": 0.042165101334651504
+        },
+        {
+          "id": "aug",
+          "name": "Orb of Augmentation",
+          "value": 0.1546,
+          "unit": "chaos",
+          "changePct": -15.14,
+          "volume": 281.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwic2NhbGUiOjF9XQ/d879c15321/CurrencyAddModToMagic.png",
+          "divineValue": 0.000764211566979733
+        },
+        {
+          "id": "awakeners-orb",
+          "name": "Awakener's Orb",
+          "value": 526.6,
+          "unit": "chaos",
+          "changePct": -10.49,
+          "volume": 5090,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVHJhbnNmZXJPcmIiLCJzY2FsZSI6MX1d/f3b1c1566f/TransferOrb.png",
+          "divineValue": 2.6030647553138904
+        },
+        {
+          "id": "bauble",
+          "name": "Glassblower's Bauble",
+          "value": 0.2653,
+          "unit": "chaos",
+          "changePct": -47.44,
+          "volume": 750.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJzY2FsZSI6MX1d/59e57027e5/CurrencyFlaskQuality.png",
+          "divineValue": 0.0013114186851211072
+        },
+        {
+          "id": "chance",
+          "name": "Orb of Chance",
+          "value": 0.2649,
+          "unit": "chaos",
+          "changePct": -55.38,
+          "volume": 265,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJzY2FsZSI6MX1d/a3f9bf0917/CurrencyUpgradeRandomly.png",
+          "divineValue": 0.001309441423628275
+        },
+        {
           "id": "elders-exalted-orb",
           "name": "Elder's Exalted Orb",
-          "value": 14.9,
+          "value": 15.6,
           "unit": "chaos",
-          "changePct": 8.97,
-          "volume": 149,
+          "changePct": 8.49,
+          "volume": 187.2,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvRWxkZXJFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/06f31a048c/ElderExaltedOrb.png",
-          "divineValue": 0.07339901477832513
+          "divineValue": 0.07711319822046465
         },
         {
           "id": "eldritch-chaos-orb",
           "name": "Eldritch Chaos Orb",
-          "value": 42.78,
+          "value": 43.16,
           "unit": "chaos",
-          "changePct": -9.74,
-          "volume": 6089,
+          "changePct": 16.04,
+          "volume": 7416,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hDaGFvc09yYiIsInNjYWxlIjoxfV0/98091fc653/EldritchChaosOrb.png",
-          "divineValue": 0.21073891625615765
+          "divineValue": 0.21334651507661886
         },
         {
           "id": "eldritch-exalted-orb",
           "name": "Eldritch Exalted Orb",
-          "value": 2.12,
+          "value": 2.32,
           "unit": "chaos",
-          "changePct": 20.65,
-          "volume": 514,
+          "changePct": 37.42,
+          "volume": 325.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/2da131e652/EldritchExaltedOrb.png",
-          "divineValue": 0.010443349753694582
+          "divineValue": 0.011468116658428076
         },
         {
           "id": "eldritch-orb-of-annulment",
           "name": "Eldritch Orb of Annulment",
-          "value": 30.17,
+          "value": 34.13,
           "unit": "chaos",
-          "changePct": -24.7,
-          "volume": 5108,
+          "changePct": -3.46,
+          "volume": 10079,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hBbm51bG1lbnRPcmIiLCJzY2FsZSI6MX1d/b58add03eb/EldritchAnnulmentOrb.png",
-          "divineValue": 0.14862068965517242
+          "divineValue": 0.16870983687592683
         },
         {
           "id": "enkindling-orb",
           "name": "Enkindling Orb",
-          "value": 0.8516,
+          "value": 0.6588,
           "unit": "chaos",
-          "changePct": -19.97,
-          "volume": 756.5,
+          "changePct": -49.22,
+          "volume": 638.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza1BsYXRlIiwic2NhbGUiOjF9XQ/7c1a584a8d/FlaskPlate.png",
-          "divineValue": 0.004195073891625616
+          "divineValue": 0.0032565496786950074
         },
         {
           "id": "exalted",
           "name": "Exalted Orb",
-          "value": 0.8547,
+          "value": 0.6566,
           "unit": "chaos",
-          "changePct": -25,
-          "volume": 4127,
+          "changePct": -35.94,
+          "volume": 3302,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
-          "divineValue": 0.004210344827586207
+          "divineValue": 0.0032456747404844286
         },
         {
           "id": "exceptional-eldritch-ichor",
           "name": "Exceptional Eldritch Ichor",
-          "value": 144.7,
+          "value": 133.4,
           "unit": "chaos",
-          "changePct": 38.79,
-          "volume": 1712,
+          "changePct": 29.6,
+          "volume": 5338,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazQiLCJzY2FsZSI6MX1d/dcf73ecd8e/TangleOrbRank4.png",
-          "divineValue": 0.7128078817733989
+          "divineValue": 0.6594167078596144
         },
         {
           "id": "fertile-catalyst",
           "name": "Fertile Catalyst",
-          "value": 12.94,
+          "value": 11.43,
           "unit": "chaos",
-          "changePct": 105.4,
-          "volume": 837,
+          "changePct": 24.84,
+          "volume": 2294,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ZlcnRpbGVDYXRhbHlzdCIsInNjYWxlIjoxfV0/74603722ac/FertileCatalyst.png",
-          "divineValue": 0.06374384236453201
+          "divineValue": 0.056500247157686596
         },
         {
           "id": "fracturing-orb",
           "name": "Fracturing Orb",
-          "value": 1749,
+          "value": 1730,
           "unit": "chaos",
-          "changePct": 3.96,
-          "volume": 69958,
+          "changePct": 0.71,
+          "volume": 112421,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYkNvbWJpbmVkIiwic2NhbGUiOjF9XQ/3fb18e8a5b/FracturingOrbCombined.png",
-          "divineValue": 8.61576354679803
+          "divineValue": 8.551655956500246
         },
         {
           "id": "fracturing-shard",
           "name": "Fracturing Shard",
-          "value": 76.99,
+          "value": 73.65,
           "unit": "chaos",
-          "changePct": 21.83,
-          "volume": 1270,
+          "changePct": 11.1,
+          "volume": 1706,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYlNoYXJkIiwic2NhbGUiOjF9XQ/34fdc6a813/FracturingOrbShard.png",
-          "divineValue": 0.3792610837438423
+          "divineValue": 0.36406327236777064
         },
         {
           "id": "fusing",
           "name": "Orb of Fusing",
-          "value": 0.1264,
+          "value": 0.1261,
           "unit": "chaos",
-          "changePct": -0.61,
-          "volume": 2606,
+          "changePct": 3.91,
+          "volume": 5712,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInNjYWxlIjoxfV0/c5e1959880/CurrencyRerollSocketLinks.png",
-          "divineValue": 0.0006226600985221676
+          "divineValue": 0.0006233316856154226
         },
         {
           "id": "grand-eldritch-ember",
           "name": "Grand Eldritch Ember",
-          "value": 11.09,
+          "value": 6.54,
           "unit": "chaos",
-          "changePct": -10.73,
-          "volume": 6766,
+          "changePct": -36.49,
+          "volume": 3254,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmszIiwic2NhbGUiOjF9XQ/0486f1ac82/CleansingFireOrbRank3.png",
-          "divineValue": 0.05463054187192118
+          "divineValue": 0.032328225407810184
         },
         {
           "id": "grand-eldritch-ichor",
           "name": "Grand Eldritch Ichor",
-          "value": 2.35,
+          "value": 2.11,
           "unit": "chaos",
-          "changePct": -15.31,
-          "volume": 2321,
+          "changePct": -24.13,
+          "volume": 2070,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazMiLCJzY2FsZSI6MX1d/199f3b36f3/TangleOrbRank3.png",
-          "divineValue": 0.011576354679802956
+          "divineValue": 0.010430054374691052
         },
         {
           "id": "greater-eldritch-ember",
           "name": "Greater Eldritch Ember",
-          "value": 0.464,
+          "value": 0.4624,
           "unit": "chaos",
-          "changePct": -44.49,
-          "volume": 290,
+          "changePct": -48.06,
+          "volume": 406.3,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsyIiwic2NhbGUiOjF9XQ/698817b93d/CleansingFireOrbRank2.png",
-          "divineValue": 0.002285714285714286
+          "divineValue": 0.0022857142857142855
         },
         {
           "id": "greater-eldritch-ichor",
           "name": "Greater Eldritch Ichor",
-          "value": 0.567,
+          "value": 0.7346,
           "unit": "chaos",
-          "changePct": -31.72,
-          "volume": 214.3,
+          "changePct": -8.73,
+          "volume": 354.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazIiLCJzY2FsZSI6MX1d/689d1897c7/TangleOrbRank2.png",
-          "divineValue": 0.0027931034482758616
+          "divineValue": 0.003631240731586752
         },
         {
           "id": "imbued-catalyst",
           "name": "Imbued Catalyst",
-          "value": 0.1968,
+          "value": 0.2577,
           "unit": "chaos",
-          "changePct": 54.7,
-          "volume": 33.17,
+          "changePct": 157.4,
+          "volume": 44.67,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ltYnVlZENhdGFseXN0Iiwic2NhbGUiOjF9XQ/cce071aa45/ImbuedCatalyst.png",
-          "divineValue": 0.0009694581280788177
+          "divineValue": 0.001273850716757291
         },
         {
           "id": "instilling-orb",
           "name": "Instilling Orb",
-          "value": 0.1923,
+          "value": 0.1282,
           "unit": "chaos",
-          "changePct": 74.87,
-          "volume": 120.3,
+          "changePct": -25,
+          "volume": 110.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza0luamVjdG9yIiwic2NhbGUiOjF9XQ/efc518b1be/FlaskInjector.png",
-          "divineValue": 0.0009472906403940887
+          "divineValue": 0.0006337123084527929
         },
         {
           "id": "intrinsic-catalyst",
           "name": "Intrinsic Catalyst",
-          "value": 0.2836,
+          "value": 0.3644,
           "unit": "chaos",
-          "changePct": 9.18,
-          "volume": 147.3,
+          "changePct": -1.95,
+          "volume": 205.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ludHJpbnNpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/cea67fbce2/IntrinsicCatalyst.png",
-          "divineValue": 0.0013970443349753696
+          "divineValue": 0.001801285219970341
         },
         {
           "id": "jewellers",
           "name": "Jeweller's Orb",
-          "value": 0.02866,
+          "value": 0.02664,
           "unit": "chaos",
-          "changePct": 22.11,
-          "volume": 558.5,
+          "changePct": -6.82,
+          "volume": 466.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwic2NhbGUiOjF9XQ/ba411ff58a/CurrencyRerollSocketNumbers.png",
-          "divineValue": 0.00014118226600985223
+          "divineValue": 0.00013168561542263964
         },
         {
           "id": "lesser-eldritch-ember",
           "name": "Lesser Eldritch Ember",
-          "value": 0.3806,
+          "value": 0.3484,
           "unit": "chaos",
-          "changePct": 37.61,
-          "volume": 212.3,
+          "changePct": 18.4,
+          "volume": 240.2,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsxIiwic2NhbGUiOjF9XQ/c7df0e0316/CleansingFireOrbRank1.png",
-          "divineValue": 0.0018748768472906404
+          "divineValue": 0.0017221947602570438
         },
         {
           "id": "lesser-eldritch-ichor",
           "name": "Lesser Eldritch Ichor",
-          "value": 0.3247,
+          "value": 0.221,
           "unit": "chaos",
-          "changePct": 70.72,
-          "volume": 166,
+          "changePct": 2.61,
+          "volume": 158.2,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazEiLCJzY2FsZSI6MX1d/70e5e53590/TangleOrbRank1.png",
-          "divineValue": 0.0015995073891625616
+          "divineValue": 0.001092436974789916
         },
         {
           "id": "mavens-chisel-of-avarice",
           "name": "Maven's Chisel of Avarice",
-          "value": 380.1,
+          "value": 334.3,
           "unit": "chaos",
-          "changePct": -32.47,
-          "volume": 9438,
+          "changePct": -30.85,
+          "volume": 14765,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw0Iiwic2NhbGUiOjF9XQ/d878502dc7/MavenChisel4.png",
-          "divineValue": 1.8724137931034484
+          "divineValue": 1.6524962926347009
         },
         {
           "id": "mavens-chisel-of-threads",
           "name": "Maven's Chisel of Threads",
-          "value": 16.76,
+          "value": 17.08,
           "unit": "chaos",
-          "changePct": 202.7,
-          "volume": 114.5,
+          "changePct": 106.5,
+          "volume": 327.3,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwzIiwic2NhbGUiOjF9XQ/a7a9ac8f01/MavenChisel3.png",
-          "divineValue": 0.08256157635467981
+          "divineValue": 0.08442906574394463
         },
         {
           "id": "orb-of-conflict",
           "name": "Orb of Conflict",
-          "value": 376.9,
+          "value": 379.7,
           "unit": "chaos",
-          "changePct": -12.28,
-          "volume": 10994,
+          "changePct": 0.49,
+          "volume": 16012,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29uZmxpY3RPcmJSYW5rMSIsInNjYWxlIjoxfV0/7e02c990fc/ConflictOrbRank1.png",
-          "divineValue": 1.8566502463054186
+          "divineValue": 1.8769154720711811
         },
         {
           "id": "orb-of-intention",
           "name": "Orb of Intention",
-          "value": 2,
+          "value": 2.69,
           "unit": "chaos",
-          "changePct": 84.62,
-          "volume": 1,
+          "changePct": 168.8,
+          "volume": 7.17,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMyIsInNjYWxlIjoxfV0/50ef504807/ZanaPinnacleOrb3.png",
-          "divineValue": 0.009852216748768473
+          "divineValue": 0.013297083539298071
         },
         {
           "id": "orb-of-remembrance",
           "name": "Orb of Remembrance",
-          "value": 176.5,
+          "value": 194.5,
           "unit": "chaos",
-          "changePct": 0.33,
-          "volume": 2030,
+          "changePct": 7.1,
+          "volume": 9337,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMSIsInNjYWxlIjoxfV0/c91033d1be/ZanaPinnacleOrb1.png",
-          "divineValue": 0.8694581280788177
+          "divineValue": 0.9614434008897677
         },
         {
           "id": "orb-of-unmaking",
           "name": "Orb of Unmaking",
-          "value": 0.2389,
+          "value": 0.1671,
           "unit": "chaos",
-          "changePct": 27.61,
-          "volume": 361.3,
+          "changePct": 5.76,
+          "volume": 337.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVncmV0T3JiIiwic2NhbGUiOjF9XQ/beae1b00c7/RegretOrb.png",
-          "divineValue": 0.001176847290640394
+          "divineValue": 0.0008260009886307464
         },
         {
           "id": "orb-of-unravelling",
           "name": "Orb of Unravelling",
-          "value": 13.63,
+          "value": 11.86,
           "unit": "chaos",
-          "changePct": 39.36,
-          "volume": 43.17,
+          "changePct": 9.6,
+          "volume": 55.33,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMiIsInNjYWxlIjoxfV0/68c2c8e04c/ZanaPinnacleOrb2.png",
-          "divineValue": 0.06714285714285714
+          "divineValue": 0.05862580326248146
         },
         {
           "id": "primal-lifeforce",
           "name": "Primal Crystallised Lifeforce",
-          "value": 0.03293,
+          "value": 0.03254,
           "unit": "chaos",
-          "changePct": -19.58,
-          "volume": 86872,
+          "changePct": -12.53,
+          "volume": 121960,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/c498cdfd7f/PrimalLifeforce.png",
-          "divineValue": 0.00016221674876847292
+          "divineValue": 0.00016085022244191792
         },
         {
           "id": "redeemers-exalted-orb",
           "name": "Redeemer's Exalted Orb",
-          "value": 21.74,
+          "value": 20.23,
           "unit": "chaos",
-          "changePct": 35.58,
-          "volume": 126.8,
+          "changePct": -50,
+          "volume": 67.42,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9FeXJpZU9yYiIsInNjYWxlIjoxfV0/8ec9b52d65/EyrieOrb.png",
-          "divineValue": 0.1070935960591133
+          "divineValue": 0.09999999999999999
         },
         {
           "id": "reflecting-mist",
           "name": "Reflecting Mist",
-          "value": 2131,
+          "value": 2151,
           "unit": "chaos",
-          "changePct": -30.76,
-          "volume": 15629,
+          "changePct": -32.24,
+          "volume": 25451,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVmbGVjdGl2ZU1pc3QiLCJzY2FsZSI6MX1d/26956f795e/ReflectiveMist.png",
-          "divineValue": 10.497536945812808
+          "divineValue": 10.632723677706377
         },
         {
           "id": "regal",
           "name": "Regal Orb",
-          "value": 0.1719,
+          "value": 0.1689,
           "unit": "chaos",
-          "changePct": 5.44,
-          "volume": 180.3,
+          "changePct": 31.38,
+          "volume": 333.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJzY2FsZSI6MX1d/0ded706f57/CurrencyUpgradeMagicToRare.png",
-          "divineValue": 0.0008467980295566503
+          "divineValue": 0.0008348986653484923
         },
         {
           "id": "regret",
           "name": "Orb of Regret",
-          "value": 0.6135,
+          "value": 0.5286,
           "unit": "chaos",
-          "changePct": 3.46,
-          "volume": 1282,
+          "changePct": -8.87,
+          "volume": 1487,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJzY2FsZSI6MX1d/32d499f562/CurrencyPassiveSkillRefund.png",
-          "divineValue": 0.0030221674876847295
+          "divineValue": 0.002612951062778052
         },
         {
           "id": "sacred-lifeforce",
           "name": "Sacred Crystallised Lifeforce",
-          "value": 59.87,
+          "value": 70.3,
           "unit": "chaos",
-          "changePct": 35.16,
-          "volume": 868.2,
+          "changePct": -1.36,
+          "volume": 1921,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9TYWNyZWRMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/edfba3c893/SacredLifeforce.png",
-          "divineValue": 0.2949261083743842
+          "divineValue": 0.347503707365299
         },
         {
           "id": "sandswept-lifeforce",
           "name": "Crystallised Rancour",
-          "value": 301.9,
+          "value": 394.6,
           "unit": "chaos",
-          "changePct": 0.84,
-          "volume": 4026,
+          "changePct": 17.65,
+          "volume": 21507,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9GYXJpZHVuTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/8852b4c459/FaridunLifeforce.png",
-          "divineValue": 1.4871921182266008
+          "divineValue": 1.9505684626791893
         },
         {
           "id": "scour",
           "name": "Orb of Scouring",
-          "value": 0.7733,
+          "value": 0.7674,
           "unit": "chaos",
-          "changePct": -4.16,
-          "volume": 13594,
+          "changePct": -12.59,
+          "volume": 13433,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJzY2FsZSI6MX1d/a0981d67fe/CurrencyConvertToNormal.png",
-          "divineValue": 0.00380935960591133
+          "divineValue": 0.003793376173999011
         },
         {
           "id": "scrap",
           "name": "Armourer's Scrap",
-          "value": 0.1084,
+          "value": 0.07659,
           "unit": "chaos",
-          "changePct": -29.96,
-          "volume": 146.7,
+          "changePct": -40.88,
+          "volume": 250.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5Iiwic2NhbGUiOjF9XQ/fc4e26afbc/CurrencyArmourQuality.png",
-          "divineValue": 0.0005339901477832512
+          "divineValue": 0.00037859614434008896
         },
         {
           "id": "shapers-exalted-orb",
           "name": "Shaper's Exalted Orb",
-          "value": 19.2,
+          "value": 20.46,
           "unit": "chaos",
-          "changePct": -17.31,
-          "volume": 268.8,
+          "changePct": -32.72,
+          "volume": 412.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvU2hhcGVyRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/a8cac8676e/ShaperExaltedOrb.png",
-          "divineValue": 0.09458128078817733
-        },
-        {
-          "id": "soul-core-of-instability",
-          "name": "Soul Core of Instability",
-          "value": 1185,
-          "unit": "chaos",
-          "changePct": 20.19,
-          "volume": 18166,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpYyIsInNjYWxlIjoxfV0/df392887b5/SoulCoreGeneric.png",
-          "divineValue": 5.83743842364532
-        },
-        {
-          "id": "soul-core-of-might",
-          "name": "Soul Core of Might",
-          "value": 3476,
-          "unit": "chaos",
-          "changePct": 12.31,
-          "volume": 27232,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY1N0cmVuZ3RoIiwic2NhbGUiOjF9XQ/ec0c904c58/SoulCoreGenericStrength.png",
-          "divineValue": 17.123152709359605
-        },
-        {
-          "id": "tainted-blacksmiths-whetstone",
-          "name": "Tainted Blacksmith's Whetstone",
-          "value": 1.45,
-          "unit": "chaos",
-          "changePct": -25.67,
-          "volume": 14,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUJsYWNrc21pdGhXaGV0c3RvbmUiLCJzY2FsZSI6MX1d/0309648ccb/HellscapeBlacksmithWhetstone.png",
-          "divineValue": 0.007142857142857143
-        },
-        {
-          "id": "tainted-exalted-orb",
-          "name": "Tainted Exalted Orb",
-          "value": 41,
-          "unit": "chaos",
-          "changePct": 1.02,
-          "volume": 334.8,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/68a0ea3020/HellscapeExaltedOrb.png",
-          "divineValue": 0.2019704433497537
-        },
-        {
-          "id": "tainted-orb-of-fusing",
-          "name": "Tainted Orb of Fusing",
-          "value": 19.05,
-          "unit": "chaos",
-          "changePct": -7.79,
-          "volume": 1264,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU9yYk9mRnVzaW5nIiwic2NhbGUiOjF9XQ/845f3c20ed/HellscapeOrbOfFusing.png",
-          "divineValue": 0.0938423645320197
-        },
-        {
-          "id": "tempering-catalyst",
-          "name": "Tempering Catalyst",
-          "value": 4.28,
-          "unit": "chaos",
-          "changePct": -18.97,
-          "volume": 340.2,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RlbXBlcmluZ0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/6bf69c356e/TemperingCatalyst.png",
-          "divineValue": 0.021083743842364534
-        },
-        {
-          "id": "turbulent-catalyst",
-          "name": "Turbulent Catalyst",
-          "value": 0.3704,
-          "unit": "chaos",
-          "changePct": -28.02,
-          "volume": 38.83,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png",
-          "divineValue": 0.0018246305418719213
-        },
-        {
-          "id": "veiled-exalted-orb",
-          "name": "Veiled Exalted Orb",
-          "value": 1297,
-          "unit": "chaos",
-          "changePct": -7.69,
-          "volume": 14918,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/976e8acb0b/VeiledExaltedOrb.png",
-          "divineValue": 6.389162561576355
-        },
-        {
-          "id": "vivid-lifeforce",
-          "name": "Vivid Crystallised Lifeforce",
-          "value": 0.03041,
-          "unit": "chaos",
-          "changePct": -11.58,
-          "volume": 83929,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInNjYWxlIjoxfV0/a355b8a5a2/VividLifeforce.png",
-          "divineValue": 0.00014980295566502464
-        },
-        {
-          "id": "wild-lifeforce",
-          "name": "Wild Crystallised Lifeforce",
-          "value": 0.03316,
-          "unit": "chaos",
-          "changePct": -17.34,
-          "volume": 77874,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/e3d0b372b0/WildLifeforce.png",
-          "divineValue": 0.0001633497536945813
-        },
-        {
-          "id": "chrome",
-          "name": "Chromatic Orb",
-          "value": 1.83,
-          "unit": "chaos",
-          "changePct": -11.32,
-          "volume": 11739,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwic2NhbGUiOjF9XQ/19c8ddae20/CurrencyRerollSocketColours.png",
-          "divineValue": 0.009014778325123153
-        },
-        {
-          "id": "cluster-fog",
-          "name": "Refracting Fog",
-          "value": 1593,
-          "unit": "chaos",
-          "changePct": -36.9,
-          "volume": 6901,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0iLCJzY2FsZSI6MX1d/e343b7ca20/Delirium.png",
-          "divineValue": 7.847290640394089
-        },
-        {
-          "id": "crusaders-exalted-orb",
-          "name": "Crusader's Exalted Orb",
-          "value": 31.61,
-          "unit": "chaos",
-          "changePct": 81.21,
-          "volume": 94.83,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9DcnVzYWRlck9yYiIsInNjYWxlIjoxfV0/8b48230188/CrusaderOrb.png",
-          "divineValue": 0.15571428571428572
-        },
-        {
-          "id": "dextral-catalyst",
-          "name": "Dextral Catalyst",
-          "value": 155.9,
-          "unit": "chaos",
-          "changePct": -5.07,
-          "volume": 3586,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1F1YWxpdHlTdWZmaXhDYXRhbHlzdCIsInNjYWxlIjoxfV0/e38f82e21d/QualitySuffixCatalyst.png",
-          "divineValue": 0.7679802955665025
-        },
-        {
-          "id": "hinekoras-lock",
-          "name": "Hinekora's Lock",
-          "value": 48014,
-          "unit": "chaos",
-          "changePct": 0.47,
-          "volume": 304086,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGluZWtvcmFzTG9jayIsInNjYWxlIjoxfV0/b188026e7f/HinekorasLock.png",
-          "divineValue": 236.52216748768473
+          "divineValue": 0.10113692535837865
         },
         {
           "id": "soul-core-of-finesse",
           "name": "Soul Core of Finesse",
-          "value": 2603,
+          "value": 2262,
           "unit": "chaos",
-          "changePct": -9.81,
-          "volume": 14749,
+          "changePct": -26.72,
+          "volume": 16585,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY0RleHRlcml0eSIsInNjYWxlIjoxfV0/2729235e41/SoulCoreGenericDexterity.png",
-          "divineValue": 12.822660098522167
+          "divineValue": 11.181413741967374
+        },
+        {
+          "id": "soul-core-of-instability",
+          "name": "Soul Core of Instability",
+          "value": 1103,
+          "unit": "chaos",
+          "changePct": 14.83,
+          "volume": 23900,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpYyIsInNjYWxlIjoxfV0/df392887b5/SoulCoreGeneric.png",
+          "divineValue": 5.4522985664854176
+        },
+        {
+          "id": "tainted-blacksmiths-whetstone",
+          "name": "Tainted Blacksmith's Whetstone",
+          "value": 1.7,
+          "unit": "chaos",
+          "changePct": -21.49,
+          "volume": 25.17,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUJsYWNrc21pdGhXaGV0c3RvbmUiLCJzY2FsZSI6MX1d/0309648ccb/HellscapeBlacksmithWhetstone.png",
+          "divineValue": 0.008403361344537815
+        },
+        {
+          "id": "tainted-exalted-orb",
+          "name": "Tainted Exalted Orb",
+          "value": 60.23,
+          "unit": "chaos",
+          "changePct": 62.85,
+          "volume": 3353,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/68a0ea3020/HellscapeExaltedOrb.png",
+          "divineValue": 0.2977261492832427
+        },
+        {
+          "id": "tainted-orb-of-fusing",
+          "name": "Tainted Orb of Fusing",
+          "value": 20.93,
+          "unit": "chaos",
+          "changePct": 5.14,
+          "volume": 1618,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU9yYk9mRnVzaW5nIiwic2NhbGUiOjF9XQ/845f3c20ed/HellscapeOrbOfFusing.png",
+          "divineValue": 0.10346020761245674
+        },
+        {
+          "id": "tempering-catalyst",
+          "name": "Tempering Catalyst",
+          "value": 4.84,
+          "unit": "chaos",
+          "changePct": 10.79,
+          "volume": 234.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RlbXBlcmluZ0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/6bf69c356e/TemperingCatalyst.png",
+          "divineValue": 0.023924864063272367
+        },
+        {
+          "id": "turbulent-catalyst",
+          "name": "Turbulent Catalyst",
+          "value": 0.2848,
+          "unit": "chaos",
+          "changePct": -53.94,
+          "volume": 67.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png",
+          "divineValue": 0.001407810182896688
+        },
+        {
+          "id": "veiled-exalted-orb",
+          "name": "Veiled Exalted Orb",
+          "value": 1367,
+          "unit": "chaos",
+          "changePct": 1.08,
+          "volume": 16855,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/976e8acb0b/VeiledExaltedOrb.png",
+          "divineValue": 6.757291151754819
+        },
+        {
+          "id": "vivid-lifeforce",
+          "name": "Vivid Crystallised Lifeforce",
+          "value": 0.03033,
+          "unit": "chaos",
+          "changePct": -5.58,
+          "volume": 120915,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInNjYWxlIjoxfV0/a355b8a5a2/VividLifeforce.png",
+          "divineValue": 0.00014992585269401877
+        },
+        {
+          "id": "wild-lifeforce",
+          "name": "Wild Crystallised Lifeforce",
+          "value": 0.03311,
+          "unit": "chaos",
+          "changePct": -8.42,
+          "volume": 108746,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/e3d0b372b0/WildLifeforce.png",
+          "divineValue": 0.00016366782006920416
+        },
+        {
+          "id": "chrome",
+          "name": "Chromatic Orb",
+          "value": 1.67,
+          "unit": "chaos",
+          "changePct": -28.99,
+          "volume": 15001,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwic2NhbGUiOjF9XQ/19c8ddae20/CurrencyRerollSocketColours.png",
+          "divineValue": 0.008255066732575382
+        },
+        {
+          "id": "cluster-fog",
+          "name": "Refracting Fog",
+          "value": 2178,
+          "unit": "chaos",
+          "changePct": -8.79,
+          "volume": 14158,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0iLCJzY2FsZSI6MX1d/e343b7ca20/Delirium.png",
+          "divineValue": 10.766188828472565
+        },
+        {
+          "id": "crusaders-exalted-orb",
+          "name": "Crusader's Exalted Orb",
+          "value": 34.16,
+          "unit": "chaos",
+          "changePct": 132.4,
+          "volume": 108.2,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9DcnVzYWRlck9yYiIsInNjYWxlIjoxfV0/8b48230188/CrusaderOrb.png",
+          "divineValue": 0.16885813148788925
+        },
+        {
+          "id": "dextral-catalyst",
+          "name": "Dextral Catalyst",
+          "value": 144.6,
+          "unit": "chaos",
+          "changePct": -13.28,
+          "volume": 3978,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1F1YWxpdHlTdWZmaXhDYXRhbHlzdCIsInNjYWxlIjoxfV0/e38f82e21d/QualitySuffixCatalyst.png",
+          "divineValue": 0.7147800296589223
+        },
+        {
+          "id": "hinekoras-lock",
+          "name": "Hinekora's Lock",
+          "value": 48397,
+          "unit": "chaos",
+          "changePct": -1.07,
+          "volume": 621094,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGluZWtvcmFzTG9jayIsInNjYWxlIjoxfV0/b188026e7f/HinekorasLock.png",
+          "divineValue": 239.23381117152744
+        },
+        {
+          "id": "soul-core-of-might",
+          "name": "Soul Core of Might",
+          "value": 3672,
+          "unit": "chaos",
+          "changePct": 20.87,
+          "volume": 50800,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY1N0cmVuZ3RoIiwic2NhbGUiOjF9XQ/ec0c904c58/SoulCoreGenericStrength.png",
+          "divineValue": 18.15126050420168
         },
         {
           "id": "exceptional-eldritch-ember",
           "name": "Exceptional Eldritch Ember",
-          "value": 99.91,
+          "value": 192.1,
           "unit": "chaos",
-          "changePct": 7.51,
-          "volume": 1798,
+          "changePct": 14.72,
+          "volume": 23563,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbms0Iiwic2NhbGUiOjF9XQ/c2c828fa16/CleansingFireOrbRank4.png",
-          "divineValue": 0.49216748768472907
+          "divineValue": 0.9495798319327731
         },
         {
           "id": "flesh-of-xesht",
           "name": "Flesh of Xesht",
-          "value": 40,
+          "value": 57.49,
           "unit": "chaos",
-          "changePct": -20.39,
-          "volume": 213.3,
+          "changePct": 53.48,
+          "volume": 373.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Db3JlQnJlYWNoQ3VycmVuY3kiLCJzY2FsZSI6MX1d/32fda5c220/CoreBreachCurrency.png",
-          "divineValue": 0.19704433497536947
+          "divineValue": 0.28418190805734056
         },
         {
           "id": "foulborn-exalted-orb",
           "name": "Foulborn Exalted Orb",
-          "value": 32.39,
+          "value": 37.41,
           "unit": "chaos",
-          "changePct": 3.73,
-          "volume": 6872,
+          "changePct": -9.71,
+          "volume": 11529,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkV4YWx0ZWQiLCJzY2FsZSI6MX1d/e2146eb9af/FoulbornExalted.png",
-          "divineValue": 0.15955665024630541
+          "divineValue": 0.18492338111715273
         },
         {
           "id": "foulborn-orb-of-augmentation",
           "name": "Foulborn Orb of Augmentation",
-          "value": 0.5246,
+          "value": 0.278,
           "unit": "chaos",
-          "changePct": -53.01,
-          "volume": 53.33,
+          "changePct": -53.49,
+          "volume": 38,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkF1Z21lbnRhdGlvbiIsInNjYWxlIjoxfV0/44a866f879/FoulbornAugmentation.png",
-          "divineValue": 0.00258423645320197
+          "divineValue": 0.001374196737518537
         },
         {
           "id": "foulborn-regal-orb",
           "name": "Foulborn Regal Orb",
-          "value": 0.8018,
+          "value": 0.4689,
           "unit": "chaos",
-          "changePct": -19.16,
-          "volume": 88.33,
+          "changePct": -51.25,
+          "volume": 125.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9yblJlZ2FsIiwic2NhbGUiOjF9XQ/9226ef718f/FoulbornRegal.png",
-          "divineValue": 0.003949753694581281
+          "divineValue": 0.0023178447849728123
         },
         {
           "id": "gcp",
           "name": "Gemcutter's Prism",
-          "value": 1.68,
+          "value": 1.43,
           "unit": "chaos",
-          "changePct": -6.88,
-          "volume": 3636,
+          "changePct": -24.28,
+          "volume": 5772,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lHZW1RdWFsaXR5Iiwic2NhbGUiOjF9XQ/dbe9678a28/CurrencyGemQuality.png",
-          "divineValue": 0.008275862068965517
+          "divineValue": 0.0070687098368759265
         },
         {
           "id": "hunters-exalted-orb",
           "name": "Hunter's Exalted Orb",
-          "value": 42,
+          "value": 56.45,
           "unit": "chaos",
-          "changePct": 38.56,
-          "volume": 196,
+          "changePct": 94.9,
+          "volume": 310.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9CYXNpbGlza09yYiIsInNjYWxlIjoxfV0/cd2131d564/BasiliskOrb.png",
-          "divineValue": 0.20689655172413793
+          "divineValue": 0.27904102817597626
         },
         {
           "id": "mavens-chisel-of-divination",
           "name": "Maven's Chisel of Divination",
-          "value": 48.13,
+          "value": 50.87,
           "unit": "chaos",
-          "changePct": 29.33,
-          "volume": 778.1,
+          "changePct": 5.73,
+          "volume": 1017,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw1Iiwic2NhbGUiOjF9XQ/ff3e7f02eb/MavenChisel5.png",
-          "divineValue": 0.23709359605911332
+          "divineValue": 0.2514582303509639
         },
         {
           "id": "mavens-chisel-of-procurement",
           "name": "Maven's Chisel of Procurement",
-          "value": 258.2,
+          "value": 280.3,
           "unit": "chaos",
-          "changePct": 15.41,
-          "volume": 6326,
+          "changePct": 33.85,
+          "volume": 17563,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwxIiwic2NhbGUiOjF9XQ/a21d7d73da/MavenChisel1.png",
-          "divineValue": 1.2719211822660097
+          "divineValue": 1.3855659911023233
         },
         {
           "id": "mavens-chisel-of-proliferation",
           "name": "Maven's Chisel of Proliferation",
-          "value": 102,
+          "value": 98.62,
           "unit": "chaos",
-          "changePct": 24.07,
-          "volume": 2210,
+          "changePct": 12.68,
+          "volume": 3830,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwyIiwic2NhbGUiOjF9XQ/bb82bb4150/MavenChisel2.png",
-          "divineValue": 0.5024630541871922
+          "divineValue": 0.4874938210578349
         },
         {
           "id": "mavens-orb",
           "name": "Orb of Dominance",
-          "value": 865.3,
+          "value": 873.1,
           "unit": "chaos",
-          "changePct": 13.94,
-          "volume": 8220,
+          "changePct": 14.38,
+          "volume": 8731,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5PcmIiLCJzY2FsZSI6MX1d/f307d80bfd/MavenOrb.png",
-          "divineValue": 4.262561576354679
+          "divineValue": 4.31586752347998
         },
         {
           "id": "mirror",
           "name": "Mirror of Kalandra",
-          "value": 265257,
+          "value": 262513,
           "unit": "chaos",
-          "changePct": 0.41,
-          "volume": 2298897,
+          "changePct": 0.6,
+          "volume": 1750086,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lEdXBsaWNhdGUiLCJzY2FsZSI6MX1d/8d7fea29d1/CurrencyDuplicate.png",
-          "divineValue": 1306.6847290640394
+          "divineValue": 1297.6421156697972
         },
         {
           "id": "mirror-shard",
           "name": "Mirror Shard",
-          "value": 13465,
+          "value": 13426,
           "unit": "chaos",
-          "changePct": 0.56,
-          "volume": 132406,
+          "changePct": 1.72,
+          "volume": 194671,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWlycm9yU2hhcmQiLCJzY2FsZSI6MX1d/698183ea2b/MirrorShard.png",
-          "divineValue": 66.33004926108374
+          "divineValue": 66.36678200692042
         },
         {
           "id": "noxious-catalyst",
           "name": "Noxious Catalyst",
-          "value": 0.385,
+          "value": 0.3069,
           "unit": "chaos",
-          "changePct": -12.49,
-          "volume": 13.67,
+          "changePct": -25.16,
+          "volume": 63.83,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NoYW9zUGh5c2ljYWxDYXRhbHlzdCIsInNjYWxlIjoxfV0/2b886f8343/ChaosPhysicalCatalyst.png",
-          "divineValue": 0.001896551724137931
+          "divineValue": 0.0015170538803756797
         },
         {
           "id": "originators-exalted-orb",
           "name": "Originator's Exalted Orb",
-          "value": 18.48,
+          "value": 17.73,
           "unit": "chaos",
-          "changePct": 4.75,
-          "volume": 10923,
+          "changePct": -11.18,
+          "volume": 9035,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvT3JpZ2luYXRvcnNFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/49732248b0/OriginatorsExaltedOrb.png",
-          "divineValue": 0.0910344827586207
+          "divineValue": 0.08764211566979732
         },
         {
           "id": "portal",
           "name": "Portal Scroll",
-          "value": 0.07036,
+          "value": 0.07907,
           "unit": "chaos",
-          "changePct": -10.1,
-          "volume": 502.2,
+          "changePct": 10.64,
+          "volume": 591,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQb3J0YWwiLCJzY2FsZSI6MX1d/d92d3478a0/CurrencyPortal.png",
-          "divineValue": 0.0003466009852216749
+          "divineValue": 0.00039085516559565
         },
         {
           "id": "primordial-exalted-orb",
           "name": "Primordial Exalted Orb",
-          "value": 36.1,
+          "value": 32.67,
           "unit": "chaos",
-          "changePct": -9.22,
-          "volume": 1708,
+          "changePct": -31.87,
+          "volume": 2069,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU3Ryb25naG9sZHMvUHJpbW9yZGlhbEV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/e885112ad7/PrimordialExaltedOrb.png",
-          "divineValue": 0.17783251231527095
+          "divineValue": 0.16149283242708848
         },
         {
           "id": "prismatic-catalyst",
           "name": "Prismatic Catalyst",
-          "value": 21.39,
+          "value": 25.88,
           "unit": "chaos",
-          "changePct": 48.6,
-          "volume": 1861,
+          "changePct": 58.61,
+          "volume": 3162,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1ByaXNtYXRpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/1e725fd26d/PrismaticCatalyst.png",
-          "divineValue": 0.10536945812807882
+          "divineValue": 0.12792881858625801
         },
         {
           "id": "rogues-marker",
           "name": "Rogue's Marker",
-          "value": 0.009719,
+          "value": 0.0121,
           "unit": "chaos",
-          "changePct": 4.6,
-          "volume": 13193,
+          "changePct": 52.59,
+          "volume": 17563,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVpc3QvSGVpc3RDb2luQ3VycmVuY3kiLCJzY2FsZSI6MX1d/335e66630d/HeistCoinCurrency.png",
-          "divineValue": 0.00004787684729064039
+          "divineValue": 0.000059812160158180916
         },
         {
           "id": "sacred-orb",
           "name": "Sacred Orb",
-          "value": 16.05,
+          "value": 20.75,
           "unit": "chaos",
-          "changePct": -45.09,
-          "volume": 1289,
+          "changePct": -21.95,
+          "volume": 2216,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FjcmVkT3JiIiwic2NhbGUiOjF9XQ/0380fd0dba/SacredOrb.png",
-          "divineValue": 0.079064039408867
+          "divineValue": 0.10257043994068214
         },
         {
           "id": "sinistral-catalyst",
           "name": "Sinistral Catalyst",
-          "value": 39.03,
+          "value": 34.95,
           "unit": "chaos",
-          "changePct": -20.19,
-          "volume": 1861,
+          "changePct": -38.96,
+          "volume": 1596,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1F1YWxpdHlQcmVmaXhDYXRhbHlzdCIsInNjYWxlIjoxfV0/0a6b5dfbf8/QualityPrefixCatalyst.png",
-          "divineValue": 0.19226600985221676
+          "divineValue": 0.17276322293623333
         },
         {
           "id": "soul-core-of-intellect",
           "name": "Soul Core of Intellect",
-          "value": 3025,
+          "value": 2526,
           "unit": "chaos",
-          "changePct": -10.38,
-          "volume": 15629,
+          "changePct": -29.23,
+          "volume": 23158,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY0ludGVsbGlnZW5jZSIsInNjYWxlIjoxfV0/34f9cc2429/SoulCoreGenericIntelligence.png",
-          "divineValue": 14.901477832512315
+          "divineValue": 12.486406327236777
         },
         {
           "id": "stacked-deck",
           "name": "Stacked Deck",
-          "value": 4.23,
+          "value": 4.21,
           "unit": "chaos",
-          "changePct": -4.56,
-          "volume": 243905,
+          "changePct": -4.38,
+          "volume": 410916,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwic2NhbGUiOjF9XQ/8e83aea79a/Deck.png",
-          "divineValue": 0.020837438423645323
+          "divineValue": 0.020810677212061295
         },
         {
           "id": "tailoring-orb",
           "name": "Tailoring Orb",
-          "value": 462.8,
+          "value": 512.9,
           "unit": "chaos",
-          "changePct": -42.96,
-          "volume": 15426,
+          "changePct": -38.06,
+          "volume": 40350,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudFdlYXBvbkN1cnJlbmN5Iiwic2NhbGUiOjF9XQ/d417654a23/DivineEnchantWeaponCurrency.png",
-          "divineValue": 2.2798029556650246
+          "divineValue": 2.5353435491843794
         },
         {
           "id": "tainted-armourers-scrap",
           "name": "Tainted Armourer's Scrap",
-          "value": 2.89,
+          "value": 2.64,
           "unit": "chaos",
-          "changePct": -12.21,
-          "volume": 206.3,
+          "changePct": -34.92,
+          "volume": 335.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUFybW91cmVyc1NjcmFwIiwic2NhbGUiOjF9XQ/9ee0a10625/HellscapeArmourersScrap.png",
-          "divineValue": 0.014236453201970443
+          "divineValue": 0.013049925852694018
         },
         {
           "id": "tainted-catalyst",
           "name": "Tainted Catalyst",
-          "value": 44.24,
+          "value": 54.29,
           "unit": "chaos",
-          "changePct": -3.85,
-          "volume": 2706,
+          "changePct": 39.18,
+          "volume": 7483,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RhaW50ZWRDYXRhbHlzdCIsInNjYWxlIjoxfV0/5ce364bd70/TaintedCatalyst.png",
-          "divineValue": 0.21793103448275863
+          "divineValue": 0.26836381611468113
         },
         {
           "id": "tainted-chaos-orb",
           "name": "Tainted Chaos Orb",
-          "value": 13.78,
+          "value": 12.19,
           "unit": "chaos",
-          "changePct": -25.34,
-          "volume": 62,
+          "changePct": -35.34,
+          "volume": 95.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUNoYW9zT3JiIiwic2NhbGUiOjF9XQ/64d1f4db99/HellscapeChaosOrb.png",
-          "divineValue": 0.06788177339901477
+          "divineValue": 0.06025704399406821
         },
         {
           "id": "tainted-chromatic-orb",
           "name": "Tainted Chromatic Orb",
-          "value": 5.79,
+          "value": 5.85,
           "unit": "chaos",
-          "changePct": -15.24,
-          "volume": 1290,
+          "changePct": -11.02,
+          "volume": 1615,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUNocm9tYXRpY09yYiIsInNjYWxlIjoxfV0/702d29c7ab/HellscapeChromaticOrb.png",
-          "divineValue": 0.02852216748768473
+          "divineValue": 0.028917449332674244
         },
         {
           "id": "tainted-divine-orb",
           "name": "Volatile Vaal Orb",
-          "value": 1618,
+          "value": 1690,
           "unit": "chaos",
-          "changePct": 15.24,
-          "volume": 46109,
+          "changePct": 18.84,
+          "volume": 49586,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVm9sYXRpbGVWYWFsT3JiIiwic2NhbGUiOjF9XQ/9bcdda2c63/VolatileVaalOrb.png",
-          "divineValue": 7.970443349753695
+          "divineValue": 8.353929807217003
         },
         {
           "id": "tainted-divine-teardrop",
           "name": "Tainted Divine Teardrop",
-          "value": 1488,
+          "value": 1332,
           "unit": "chaos",
-          "changePct": -26.67,
-          "volume": 1488,
+          "changePct": -34.17,
+          "volume": 2663,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZVRlYXJkcm9wT3JiIiwic2NhbGUiOjF9XQ/0d251b9d52/HellscapeTeardropOrb.png",
-          "divineValue": 7.330049261083744
+          "divineValue": 6.584280771131982
         },
         {
           "id": "tainted-jewellers-orb",
           "name": "Tainted Jeweller's Orb",
-          "value": 2.62,
+          "value": 1.84,
           "unit": "chaos",
-          "changePct": 115.5,
-          "volume": 98.83,
+          "changePct": 91.07,
+          "volume": 82.83,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUpld2VsbGVyc09yYiIsInNjYWxlIjoxfV0/f146c29db2/HellscapeJewellersOrb.png",
-          "divineValue": 0.0129064039408867
+          "divineValue": 0.009095402867029164
         },
         {
           "id": "tainted-mythic-orb",
           "name": "Tainted Mythic Orb",
-          "value": 13.8,
+          "value": 12.29,
           "unit": "chaos",
-          "changePct": -11.29,
-          "volume": 404.8,
+          "changePct": -29.15,
+          "volume": 372.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU15dGhpY09yYiIsInNjYWxlIjoxfV0/72ba97d1a8/HellscapeMythicOrb.png",
-          "divineValue": 0.06798029556650247
+          "divineValue": 0.06075135936727631
         },
         {
           "id": "tempering-orb",
           "name": "Tempering Orb",
-          "value": 944.8,
+          "value": 845.9,
           "unit": "chaos",
-          "changePct": -6.46,
-          "volume": 44722,
+          "changePct": -22.95,
+          "volume": 36372,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudEJvZHlBcm1vdXJDdXJyZW5jeSIsInNjYWxlIjoxfV0/37681eda1c/DivineEnchantBodyArmourCurrency.png",
-          "divineValue": 4.6541871921182265
+          "divineValue": 4.181413741967375
         },
         {
           "id": "transmute",
           "name": "Orb of Transmutation",
-          "value": 0.00964,
+          "value": 0.01107,
           "unit": "chaos",
-          "changePct": -71.37,
-          "volume": 67.17,
+          "changePct": -71.58,
+          "volume": 99.67,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9NYWdpYyIsInNjYWxlIjoxfV0/ded9e8ee63/CurrencyUpgradeToMagic.png",
-          "divineValue": 0.00004748768472906404
+          "divineValue": 0.000054720711814137416
         },
         {
           "id": "unstable-catalyst",
           "name": "Unstable Catalyst",
-          "value": 4.29,
+          "value": 3.96,
           "unit": "chaos",
-          "changePct": 74.94,
-          "volume": 399,
+          "changePct": 23.49,
+          "volume": 498.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NyaXRpY2FsTW9kaWZpZXJDYXRhbHlzdCIsInNjYWxlIjoxfV0/eebe548a38/CriticalModifierCatalyst.png",
-          "divineValue": 0.021133004926108374
+          "divineValue": 0.019574888779041028
         },
         {
           "id": "vaal",
           "name": "Vaal Orb",
-          "value": 0.4291,
+          "value": 0.4018,
           "unit": "chaos",
-          "changePct": -4.44,
-          "volume": 2431,
+          "changePct": -16.24,
+          "volume": 2711,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lWYWFsIiwic2NhbGUiOjF9XQ/593fe2e22e/CurrencyVaal.png",
-          "divineValue": 0.0021137931034482756
+          "divineValue": 0.001986159169550173
         },
         {
           "id": "veiled-chaos-orb",
           "name": "Veiled Chaos Orb",
-          "value": 28.23,
+          "value": 22.5,
           "unit": "chaos",
-          "changePct": -17.59,
-          "volume": 997.5,
+          "changePct": -32.51,
+          "volume": 532.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkQ2hhb3NPcmIiLCJzY2FsZSI6MX1d/fd913b89d0/VeiledChaosOrb.png",
-          "divineValue": 0.139064039408867
+          "divineValue": 0.11122095897182402
         },
         {
           "id": "warlords-exalted-orb",
           "name": "Warlord's Exalted Orb",
-          "value": 64.09,
+          "value": 81.78,
           "unit": "chaos",
-          "changePct": -25.91,
-          "volume": 480.7,
+          "changePct": 4.17,
+          "volume": 558.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9Db25xdWVyb3JPcmIiLCJzY2FsZSI6MX1d/57f0d85951/ConquerorOrb.png",
-          "divineValue": 0.3157142857142857
+          "divineValue": 0.4042511122095897
         },
         {
           "id": "whetstone",
           "name": "Blacksmith's Whetstone",
-          "value": 0.08059,
+          "value": 0.07635,
           "unit": "chaos",
-          "changePct": -38.57,
-          "volume": 54.67,
+          "changePct": -48.41,
+          "volume": 108.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lXZWFwb25RdWFsaXR5Iiwic2NhbGUiOjF9XQ/c9cd72719e/CurrencyWeaponQuality.png",
-          "divineValue": 0.0003969950738916256
+          "divineValue": 0.0003774097874443895
         },
         {
           "id": "wisdom",
           "name": "Scroll of Wisdom",
-          "value": 0.02271,
+          "value": 0.05013,
           "unit": "chaos",
-          "changePct": -2.16,
-          "volume": 159,
+          "changePct": 144.5,
+          "volume": 186,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJZGVudGlmaWNhdGlvbiIsInNjYWxlIjoxfV0/c2d03ed3fd/CurrencyIdentification.png",
-          "divineValue": 0.00011187192118226602
+          "divineValue": 0.0002478002965892239
         }
       ]
     },
@@ -1099,114 +1099,134 @@
       "source": "exchange",
       "lines": [
         {
+          "id": "blessed",
+          "name": "Blessed Orb",
+          "value": 0.8889,
+          "unit": "chaos",
+          "changePct": 166.7,
+          "volume": 1.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXBsaWNpdE1vZCIsInNjYWxlIjoxfV0/48e700cc20/CurrencyImplicitMod.png",
+          "divineValue": 0.007352357320099256
+        },
+        {
           "id": "chaos",
           "name": "Chaos Orb",
           "value": 1,
           "unit": "chaos",
-          "changePct": 29.88,
-          "volume": 413.2,
+          "changePct": 14.59,
+          "volume": 1290,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
-          "divineValue": 0.008873114463176575
+          "divineValue": 0.008271298593879239
+        },
+        {
+          "id": "alch",
+          "name": "Orb of Alchemy",
+          "value": 0.05882,
+          "unit": "chaos",
+          "changePct": 32.35,
+          "volume": 0.3333,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwic2NhbGUiOjF9XQ/0c72cd1d44/CurrencyUpgradeToRare.png",
+          "divineValue": 0.0004865177832919768
         },
         {
           "id": "alt",
           "name": "Orb of Alteration",
-          "value": 0.12,
+          "value": 0.1387,
           "unit": "chaos",
-          "changePct": 0.32,
-          "volume": 5.5,
+          "changePct": 0.62,
+          "volume": 19,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInNjYWxlIjoxfV0/6308fc8ca2/CurrencyRerollMagic.png",
-          "divineValue": 0.001064773735581189
+          "divineValue": 0.0011472291149710503
         },
         {
           "id": "annul",
           "name": "Orb of Annulment",
-          "value": 25,
+          "value": 23.22,
           "unit": "chaos",
-          "changePct": 23.15,
-          "volume": 8.33,
+          "changePct": 16.11,
+          "volume": 139.3,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwic2NhbGUiOjF9XQ/0858a418ac/AnnullOrb.png",
-          "divineValue": 0.22182786157941436
+          "divineValue": 0.1920595533498759
+        },
+        {
+          "id": "aug",
+          "name": "Orb of Augmentation",
+          "value": 0.2,
+          "unit": "chaos",
+          "changePct": 5.32,
+          "volume": 0.3333,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwic2NhbGUiOjF9XQ/d879c15321/CurrencyAddModToMagic.png",
+          "divineValue": 0.0016542597187758478
         },
         {
           "id": "bauble",
           "name": "Glassblower's Bauble",
-          "value": 1.51,
+          "value": 1.52,
           "unit": "chaos",
-          "changePct": -61.04,
-          "volume": 10.83,
+          "changePct": -62.08,
+          "volume": 15.17,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJzY2FsZSI6MX1d/59e57027e5/CurrencyFlaskQuality.png",
-          "divineValue": 0.013398402839396629
+          "divineValue": 0.012572373862696443
+        },
+        {
+          "id": "chance",
+          "name": "Orb of Chance",
+          "value": 3,
+          "unit": "chaos",
+          "changePct": 500,
+          "volume": 35,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJzY2FsZSI6MX1d/a3f9bf0917/CurrencyUpgradeRandomly.png",
+          "divineValue": 0.024813895781637715
         },
         {
           "id": "divine",
           "name": "Divine Orb",
-          "value": 112.7,
+          "value": 120.9,
           "unit": "chaos",
-          "changePct": -23.01,
-          "volume": 413.2,
+          "changePct": -12.76,
+          "volume": 1290,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
           "divineValue": 1
         },
         {
           "id": "exalted",
           "name": "Exalted Orb",
-          "value": 0.5345,
+          "value": 0.75,
           "unit": "chaos",
-          "changePct": -77.22,
-          "volume": 10.33,
+          "changePct": -69.12,
+          "volume": 23.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
-          "divineValue": 0.004742679680567879
-        },
-        {
-          "id": "fertile-catalyst",
-          "name": "Fertile Catalyst",
-          "value": 10,
-          "unit": "chaos",
-          "changePct": -77.53,
-          "volume": 5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ZlcnRpbGVDYXRhbHlzdCIsInNjYWxlIjoxfV0/74603722ac/FertileCatalyst.png",
-          "divineValue": 0.08873114463176575
+          "divineValue": 0.006203473945409429
         },
         {
           "id": "fusing",
           "name": "Orb of Fusing",
-          "value": 0.1684,
+          "value": 0.2325,
           "unit": "chaos",
-          "changePct": -32.63,
-          "volume": 16,
+          "changePct": -23.08,
+          "volume": 201.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInNjYWxlIjoxfV0/c5e1959880/CurrencyRerollSocketLinks.png",
-          "divineValue": 0.001494232475598935
+          "divineValue": 0.0019230769230769232
         },
         {
-          "id": "grand-eldritch-ichor",
-          "name": "Grand Eldritch Ichor",
-          "value": 7,
+          "id": "grand-eldritch-ember",
+          "name": "Grand Eldritch Ember",
+          "value": 6,
           "unit": "chaos",
-          "changePct": -41.11,
-          "volume": 35,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazMiLCJzY2FsZSI6MX1d/199f3b36f3/TangleOrbRank3.png",
-          "divineValue": 0.062111801242236024
-        },
-        {
-          "id": "greater-eldritch-ichor",
-          "name": "Greater Eldritch Ichor",
-          "value": 2.5,
-          "unit": "chaos",
-          "changePct": 58.65,
-          "volume": 25,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazIiLCJzY2FsZSI6MX1d/689d1897c7/TangleOrbRank2.png",
-          "divineValue": 0.022182786157941437
+          "changePct": -14.29,
+          "volume": 20,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmszIiwic2NhbGUiOjF9XQ/0486f1ac82/CleansingFireOrbRank3.png",
+          "divineValue": 0.04962779156327543
         },
         {
           "id": "instilling-orb",
           "name": "Instilling Orb",
           "value": 1,
           "unit": "chaos",
-          "changePct": 23.86,
-          "volume": 5.83,
+          "changePct": 0,
+          "volume": 0.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza0luamVjdG9yIiwic2NhbGUiOjF9XQ/efc518b1be/FlaskInjector.png",
-          "divineValue": 0.008873114463176575
+          "divineValue": 0.008271298593879239
         },
         {
           "id": "intrinsic-catalyst",
@@ -1214,9 +1234,9 @@
           "value": 3,
           "unit": "chaos",
           "changePct": 0,
-          "volume": 40,
+          "volume": 15,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ludHJpbnNpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/cea67fbce2/IntrinsicCatalyst.png",
-          "divineValue": 0.026619343389529725
+          "divineValue": 0.024813895781637715
         },
         {
           "id": "jewellers",
@@ -1224,49 +1244,39 @@
           "value": 0.1,
           "unit": "chaos",
           "changePct": -50,
-          "volume": 3.83,
+          "volume": 0.3333,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwic2NhbGUiOjF9XQ/ba411ff58a/CurrencyRerollSocketNumbers.png",
-          "divineValue": 0.0008873114463176575
+          "divineValue": 0.0008271298593879239
         },
         {
           "id": "lesser-eldritch-ember",
           "name": "Lesser Eldritch Ember",
-          "value": 0.4375,
+          "value": 0.4778,
           "unit": "chaos",
-          "changePct": -10.64,
-          "volume": 2.33,
+          "changePct": -0.47,
+          "volume": 14.33,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsxIiwic2NhbGUiOjF9XQ/c7df0e0316/CleansingFireOrbRank1.png",
-          "divineValue": 0.0038819875776397515
+          "divineValue": 0.0039520264681555005
         },
         {
           "id": "lesser-eldritch-ichor",
           "name": "Lesser Eldritch Ichor",
-          "value": 1,
+          "value": 0.9815,
           "unit": "chaos",
-          "changePct": 100,
-          "volume": 3.33,
+          "changePct": 34.63,
+          "volume": 8.83,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazEiLCJzY2FsZSI6MX1d/70e5e53590/TangleOrbRank1.png",
-          "divineValue": 0.008873114463176575
-        },
-        {
-          "id": "orb-of-unmaking",
-          "name": "Orb of Unmaking",
-          "value": 0.1429,
-          "unit": "chaos",
-          "changePct": -37.41,
-          "volume": 0.1667,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVncmV0T3JiIiwic2NhbGUiOjF9XQ/beae1b00c7/RegretOrb.png",
-          "divineValue": 0.0012679680567879326
+          "divineValue": 0.008118279569892473
         },
         {
           "id": "primal-lifeforce",
           "name": "Primal Crystallised Lifeforce",
-          "value": 0.02273,
+          "value": 0.0226,
           "unit": "chaos",
-          "changePct": 15.36,
-          "volume": 4.17,
+          "changePct": 5.93,
+          "volume": 20.15,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/c498cdfd7f/PrimalLifeforce.png",
-          "divineValue": 0.00020168589174800354
+          "divineValue": 0.00018693134822167078
         },
         {
           "id": "regal",
@@ -1274,109 +1284,159 @@
           "value": 0.6667,
           "unit": "chaos",
           "changePct": -66.67,
-          "volume": 1,
+          "volume": 1.67,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJzY2FsZSI6MX1d/0ded706f57/CurrencyUpgradeMagicToRare.png",
-          "divineValue": 0.005915705412599822
+          "divineValue": 0.005514474772539288
+        },
+        {
+          "id": "regret",
+          "name": "Orb of Regret",
+          "value": 0.625,
+          "unit": "chaos",
+          "changePct": -1,
+          "volume": 0.8333,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJzY2FsZSI6MX1d/32d499f562/CurrencyPassiveSkillRefund.png",
+          "divineValue": 0.005169561621174524
+        },
+        {
+          "id": "sacred-lifeforce",
+          "name": "Sacred Crystallised Lifeforce",
+          "value": 75,
+          "unit": "chaos",
+          "changePct": 44,
+          "volume": 12.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9TYWNyZWRMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/edfba3c893/SacredLifeforce.png",
+          "divineValue": 0.6203473945409429
         },
         {
           "id": "scour",
           "name": "Orb of Scouring",
-          "value": 0.5225,
+          "value": 0.6604,
           "unit": "chaos",
-          "changePct": -21.62,
-          "volume": 9.67,
+          "changePct": 1.92,
+          "volume": 17.5,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJzY2FsZSI6MX1d/a0981d67fe/CurrencyConvertToNormal.png",
-          "divineValue": 0.00463620230700976
+          "divineValue": 0.005462365591397849
+        },
+        {
+          "id": "scrap",
+          "name": "Armourer's Scrap",
+          "value": 0.5,
+          "unit": "chaos",
+          "changePct": 100,
+          "volume": 0.1667,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5Iiwic2NhbGUiOjF9XQ/fc4e26afbc/CurrencyArmourQuality.png",
+          "divineValue": 0.0041356492969396195
+        },
+        {
+          "id": "turbulent-catalyst",
+          "name": "Turbulent Catalyst",
+          "value": 3,
+          "unit": "chaos",
+          "changePct": 48.31,
+          "volume": 15.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png",
+          "divineValue": 0.024813895781637715
         },
         {
           "id": "vivid-lifeforce",
           "name": "Vivid Crystallised Lifeforce",
-          "value": 0.01817,
+          "value": 0.0172,
           "unit": "chaos",
-          "changePct": 0.66,
-          "volume": 56.34,
+          "changePct": -43.08,
+          "volume": 204,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInNjYWxlIjoxfV0/a355b8a5a2/VividLifeforce.png",
-          "divineValue": 0.00016122448979591836
+          "divineValue": 0.0001422663358147229
         },
         {
           "id": "wild-lifeforce",
           "name": "Wild Crystallised Lifeforce",
-          "value": 0.01818,
+          "value": 0.02088,
           "unit": "chaos",
-          "changePct": -28.7,
-          "volume": 0.6667,
+          "changePct": 9.6,
+          "volume": 523.9,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/e3d0b372b0/WildLifeforce.png",
-          "divineValue": 0.00016131322094055015
+          "divineValue": 0.0001727047146401985
         },
         {
           "id": "chrome",
           "name": "Chromatic Orb",
           "value": 1.5,
           "unit": "chaos",
-          "changePct": 184.2,
-          "volume": 3,
+          "changePct": 63.64,
+          "volume": 86,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwic2NhbGUiOjF9XQ/19c8ddae20/CurrencyRerollSocketColours.png",
-          "divineValue": 0.013309671694764862
+          "divineValue": 0.012406947890818858
         },
         {
-          "id": "hinekoras-lock",
-          "name": "Hinekora's Lock",
-          "value": 16902,
+          "id": "fracturing-orb",
+          "name": "Fracturing Orb",
+          "value": 1209,
           "unit": "chaos",
-          "changePct": -16.67,
-          "volume": 2817,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGluZWtvcmFzTG9jayIsInNjYWxlIjoxfV0/b188026e7f/HinekorasLock.png",
-          "divineValue": 149.97338065661046
+          "changePct": -31.03,
+          "volume": 201.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYkNvbWJpbmVkIiwic2NhbGUiOjF9XQ/3fb18e8a5b/FracturingOrbCombined.png",
+          "divineValue": 10
         },
         {
           "id": "foulborn-exalted-orb",
           "name": "Foulborn Exalted Orb",
-          "value": 90,
+          "value": 81,
           "unit": "chaos",
-          "changePct": 12.5,
-          "volume": 45,
+          "changePct": -19,
+          "volume": 135,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkV4YWx0ZWQiLCJzY2FsZSI6MX1d/e2146eb9af/FoulbornExalted.png",
-          "divineValue": 0.7985803016858918
-        },
-        {
-          "id": "foulborn-orb-of-augmentation",
-          "name": "Foulborn Orb of Augmentation",
-          "value": 9,
-          "unit": "chaos",
-          "changePct": 12.5,
-          "volume": 4.5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkF1Z21lbnRhdGlvbiIsInNjYWxlIjoxfV0/44a866f879/FoulbornAugmentation.png",
-          "divineValue": 0.07985803016858917
+          "divineValue": 0.6699751861042184
         },
         {
           "id": "gcp",
           "name": "Gemcutter's Prism",
-          "value": 1.75,
+          "value": 1.67,
           "unit": "chaos",
-          "changePct": 215,
-          "volume": 5.83,
+          "changePct": -16.24,
+          "volume": 17,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lHZW1RdWFsaXR5Iiwic2NhbGUiOjF9XQ/dbe9678a28/CurrencyGemQuality.png",
-          "divineValue": 0.015527950310559006
+          "divineValue": 0.013813068651778329
         },
         {
-          "id": "tainted-divine-teardrop",
-          "name": "Tainted Divine Teardrop",
-          "value": 112.7,
+          "id": "originators-exalted-orb",
+          "name": "Originator's Exalted Orb",
+          "value": 14,
           "unit": "chaos",
-          "changePct": 0,
-          "volume": 18.78,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZVRlYXJkcm9wT3JiIiwic2NhbGUiOjF9XQ/0d251b9d52/HellscapeTeardropOrb.png",
-          "divineValue": 1
+          "changePct": 7.69,
+          "volume": 9.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvT3JpZ2luYXRvcnNFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/49732248b0/OriginatorsExaltedOrb.png",
+          "divineValue": 0.11579818031430934
         },
         {
-          "id": "tempering-orb",
-          "name": "Tempering Orb",
-          "value": 338,
+          "id": "stacked-deck",
+          "name": "Stacked Deck",
+          "value": 1.98,
           "unit": "chaos",
-          "changePct": 80,
-          "volume": 169,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudEJvZHlBcm1vdXJDdXJyZW5jeSIsInNjYWxlIjoxfV0/37681eda1c/DivineEnchantBodyArmourCurrency.png",
-          "divineValue": 2.9991126885536823
+          "changePct": 2,
+          "volume": 198.3,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwic2NhbGUiOjF9XQ/8e83aea79a/Deck.png",
+          "divineValue": 0.016377171215880892
+        },
+        {
+          "id": "tainted-catalyst",
+          "name": "Tainted Catalyst",
+          "value": 30,
+          "unit": "chaos",
+          "changePct": 463.6,
+          "volume": 35,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RhaW50ZWRDYXRhbHlzdCIsInNjYWxlIjoxfV0/5ce364bd70/TaintedCatalyst.png",
+          "divineValue": 0.24813895781637715
+        },
+        {
+          "id": "tainted-mythic-orb",
+          "name": "Tainted Mythic Orb",
+          "value": 45,
+          "unit": "chaos",
+          "changePct": 350,
+          "volume": 7.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU15dGhpY09yYiIsInNjYWxlIjoxfV0/72ba97d1a8/HellscapeMythicOrb.png",
+          "divineValue": 0.3722084367245657
         },
         {
           "id": "transmute",
@@ -1384,79 +1444,29 @@
           "value": 0.1667,
           "unit": "chaos",
           "changePct": 0,
-          "volume": 0.1667,
+          "volume": 0.3333,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9NYWdpYyIsInNjYWxlIjoxfV0/ded9e8ee63/CurrencyUpgradeToMagic.png",
-          "divineValue": 0.001479148181011535
+          "divineValue": 0.001378825475599669
         },
         {
-          "id": "unstable-catalyst",
-          "name": "Unstable Catalyst",
-          "value": 7,
+          "id": "whetstone",
+          "name": "Blacksmith's Whetstone",
+          "value": 0.2,
           "unit": "chaos",
-          "changePct": -41.67,
-          "volume": 9.33,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NyaXRpY2FsTW9kaWZpZXJDYXRhbHlzdCIsInNjYWxlIjoxfV0/eebe548a38/CriticalModifierCatalyst.png",
-          "divineValue": 0.062111801242236024
+          "changePct": 0,
+          "volume": 0.6667,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lXZWFwb25RdWFsaXR5Iiwic2NhbGUiOjF9XQ/c9cd72719e/CurrencyWeaponQuality.png",
+          "divineValue": 0.0016542597187758478
         },
         {
-          "id": "veiled-chaos-orb",
-          "name": "Veiled Chaos Orb",
-          "value": 40,
+          "id": "veiled-exalted-orb",
+          "name": "Veiled Exalted Orb",
+          "value": 483.6,
           "unit": "chaos",
-          "changePct": -7.87,
-          "volume": 13.33,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkQ2hhb3NPcmIiLCJzY2FsZSI6MX1d/fd913b89d0/VeiledChaosOrb.png",
-          "divineValue": 0.354924578527063
-        },
-        {
-          "id": "chance",
-          "name": "Orb of Chance",
-          "value": 3,
-          "unit": "chaos",
-          "changePct": 50,
-          "volume": 9.5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJzY2FsZSI6MX1d/a3f9bf0917/CurrencyUpgradeRandomly.png",
-          "divineValue": 0.026619343389529725
-        },
-        {
-          "id": "tainted-orb-of-fusing",
-          "name": "Tainted Orb of Fusing",
-          "value": 30,
-          "unit": "chaos",
-          "changePct": -34.19,
-          "volume": 30,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU9yYk9mRnVzaW5nIiwic2NhbGUiOjF9XQ/845f3c20ed/HellscapeOrbOfFusing.png",
-          "divineValue": 0.26619343389529726
-        },
-        {
-          "id": "originators-exalted-orb",
-          "name": "Originator's Exalted Orb",
-          "value": 13.17,
-          "unit": "chaos",
-          "changePct": 558.3,
-          "volume": 26.33,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvT3JpZ2luYXRvcnNFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/49732248b0/OriginatorsExaltedOrb.png",
-          "divineValue": 0.11685891748003549
-        },
-        {
-          "id": "stacked-deck",
-          "name": "Stacked Deck",
-          "value": 1.19,
-          "unit": "chaos",
-          "changePct": -42.35,
-          "volume": 9.5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwic2NhbGUiOjF9XQ/8e83aea79a/Deck.png",
-          "divineValue": 0.010559006211180123
-        },
-        {
-          "id": "tainted-divine-orb",
-          "name": "Volatile Vaal Orb",
-          "value": 676.1,
-          "unit": "chaos",
-          "changePct": 20,
-          "volume": 225.4,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVm9sYXRpbGVWYWFsT3JiIiwic2NhbGUiOjF9XQ/9bcdda2c63/VolatileVaalOrb.png",
-          "divineValue": 5.999112688553683
+          "changePct": 33.33,
+          "volume": 80.59,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/976e8acb0b/VeiledExaltedOrb.png",
+          "divineValue": 4
         }
       ]
     },
@@ -1466,958 +1476,969 @@
         {
           "id": "blessed",
           "name": "Blessed Orb",
-          "value": 3.53,
+          "value": 3.51,
           "unit": "chaos",
-          "changePct": 265.4,
-          "volume": 388.7,
+          "changePct": -3.64,
+          "volume": 1157,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXBsaWNpdE1vZCIsInNjYWxlIjoxfV0/48e700cc20/CurrencyImplicitMod.png",
-          "divineValue": 0.004540192926045016
+          "divineValue": 0.0045507584597432905
         },
         {
           "id": "chaos",
           "name": "Chaos Orb",
           "value": 1,
           "unit": "chaos",
-          "changePct": -5.69,
-          "volume": 74117,
+          "changePct": -5.26,
+          "volume": 60420,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
-          "divineValue": 0.0012861736334405145
+          "divineValue": 0.0012965123816932453
         },
         {
           "id": "divine",
           "name": "Divine Orb",
-          "value": 777.5,
+          "value": 771.3,
           "unit": "chaos",
-          "changePct": 6.03,
-          "volume": 74117,
+          "changePct": 5.52,
+          "volume": 60420,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
           "divineValue": 1
         },
         {
           "id": "alch",
           "name": "Orb of Alchemy",
-          "value": 0.015,
+          "value": 0.01091,
           "unit": "chaos",
-          "changePct": -48.95,
-          "volume": 10,
+          "changePct": 10.29,
+          "volume": 1,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwic2NhbGUiOjF9XQ/0c72cd1d44/CurrencyUpgradeToRare.png",
-          "divineValue": 0.000019292604501607717
+          "divineValue": 0.000014144950084273304
         },
         {
           "id": "alt",
           "name": "Orb of Alteration",
-          "value": 0.1061,
+          "value": 0.03991,
           "unit": "chaos",
-          "changePct": 23.14,
-          "volume": 262.8,
+          "changePct": -73.51,
+          "volume": 73.17,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInNjYWxlIjoxfV0/6308fc8ca2/CurrencyRerollMagic.png",
-          "divineValue": 0.0001364630225080386
+          "divineValue": 0.00005174380915337742
         },
         {
           "id": "ancient-orb",
           "name": "Ancient Orb",
-          "value": 21.24,
+          "value": 10.02,
           "unit": "chaos",
-          "changePct": 84.16,
-          "volume": 8811,
+          "changePct": -8.69,
+          "volume": 147,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInNjYWxlIjoxfV0/83015d0dc9/AncientOrb.png",
-          "divineValue": 0.027318327974276524
+          "divineValue": 0.012991054064566316
         },
         {
           "id": "annul",
           "name": "Orb of Annulment",
-          "value": 36.7,
+          "value": 35.57,
           "unit": "chaos",
-          "changePct": -17.2,
-          "volume": 5701,
+          "changePct": -11.67,
+          "volume": 6556,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwic2NhbGUiOjF9XQ/0858a418ac/AnnullOrb.png",
-          "divineValue": 0.04720257234726689
+          "divineValue": 0.04611694541682873
         },
         {
           "id": "aug",
           "name": "Orb of Augmentation",
           "value": 0.025,
           "unit": "chaos",
-          "changePct": 11.48,
-          "volume": 13.5,
+          "changePct": 150,
+          "volume": 33.83,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwic2NhbGUiOjF9XQ/d879c15321/CurrencyAddModToMagic.png",
-          "divineValue": 0.000032154340836012867
+          "divineValue": 0.000032412809542331134
         },
         {
           "id": "bauble",
           "name": "Glassblower's Bauble",
-          "value": 2.43,
-          "unit": "chaos",
-          "changePct": 65.05,
-          "volume": 259.2,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJzY2FsZSI6MX1d/59e57027e5/CurrencyFlaskQuality.png",
-          "divineValue": 0.0031254019292604506
-        },
-        {
-          "id": "eldritch-chaos-orb",
-          "name": "Eldritch Chaos Orb",
-          "value": 127.9,
-          "unit": "chaos",
-          "changePct": -8.43,
-          "volume": 15160,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hDaGFvc09yYiIsInNjYWxlIjoxfV0/98091fc653/EldritchChaosOrb.png",
-          "divineValue": 0.1645016077170418
-        },
-        {
-          "id": "eldritch-exalted-orb",
-          "name": "Eldritch Exalted Orb",
-          "value": 22.21,
+          "value": 3,
           "unit": "chaos",
           "changePct": 0,
-          "volume": 259.2,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/2da131e652/EldritchExaltedOrb.png",
-          "divineValue": 0.028565916398713826
-        },
-        {
-          "id": "eldritch-orb-of-annulment",
-          "name": "Eldritch Orb of Annulment",
-          "value": 78.26,
-          "unit": "chaos",
-          "changePct": -13.03,
-          "volume": 5960,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hBbm51bG1lbnRPcmIiLCJzY2FsZSI6MX1d/b58add03eb/EldritchAnnulmentOrb.png",
-          "divineValue": 0.10065594855305467
-        },
-        {
-          "id": "enkindling-orb",
-          "name": "Enkindling Orb",
-          "value": 2.22,
-          "unit": "chaos",
-          "changePct": -62.86,
-          "volume": 518.3,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza1BsYXRlIiwic2NhbGUiOjF9XQ/7c1a584a8d/FlaskPlate.png",
-          "divineValue": 0.002855305466237942
-        },
-        {
-          "id": "exalted",
-          "name": "Exalted Orb",
-          "value": 4.54,
-          "unit": "chaos",
-          "changePct": 30.89,
-          "volume": 1814,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
-          "divineValue": 0.0058392282958199355
-        },
-        {
-          "id": "fertile-catalyst",
-          "name": "Fertile Catalyst",
-          "value": 58.31,
-          "unit": "chaos",
-          "changePct": 20.68,
-          "volume": 388.7,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ZlcnRpbGVDYXRhbHlzdCIsInNjYWxlIjoxfV0/74603722ac/FertileCatalyst.png",
-          "divineValue": 0.07499678456591641
-        },
-        {
-          "id": "fracturing-shard",
-          "name": "Fracturing Shard",
-          "value": 53,
-          "unit": "chaos",
-          "changePct": -3.64,
-          "volume": 17.67,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYlNoYXJkIiwic2NhbGUiOjF9XQ/34fdc6a813/FracturingOrbShard.png",
-          "divineValue": 0.06816720257234726
-        },
-        {
-          "id": "fusing",
-          "name": "Orb of Fusing",
-          "value": 0.05292,
-          "unit": "chaos",
-          "changePct": -71.98,
-          "volume": 135,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInNjYWxlIjoxfV0/c5e1959880/CurrencyRerollSocketLinks.png",
-          "divineValue": 0.00006806430868167202
-        },
-        {
-          "id": "grand-eldritch-ember",
-          "name": "Grand Eldritch Ember",
-          "value": 22.75,
-          "unit": "chaos",
-          "changePct": -34.74,
-          "volume": 2332,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmszIiwic2NhbGUiOjF9XQ/0486f1ac82/CleansingFireOrbRank3.png",
-          "divineValue": 0.029260450160771705
-        },
-        {
-          "id": "grand-eldritch-ichor",
-          "name": "Grand Eldritch Ichor",
-          "value": 1.92,
-          "unit": "chaos",
-          "changePct": -85.51,
-          "volume": 261.2,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazMiLCJzY2FsZSI6MX1d/199f3b36f3/TangleOrbRank3.png",
-          "divineValue": 0.002469453376205788
-        },
-        {
-          "id": "greater-eldritch-ember",
-          "name": "Greater Eldritch Ember",
-          "value": 6.22,
-          "unit": "chaos",
-          "changePct": -6.41,
-          "volume": 259.2,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsyIiwic2NhbGUiOjF9XQ/698817b93d/CleansingFireOrbRank2.png",
-          "divineValue": 0.008
-        },
-        {
-          "id": "greater-eldritch-ichor",
-          "name": "Greater Eldritch Ichor",
-          "value": 3.5,
-          "unit": "chaos",
-          "changePct": -22.22,
-          "volume": 30.33,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazIiLCJzY2FsZSI6MX1d/689d1897c7/TangleOrbRank2.png",
-          "divineValue": 0.0045016077170418
-        },
-        {
-          "id": "imbued-catalyst",
-          "name": "Imbued Catalyst",
-          "value": 0.125,
-          "unit": "chaos",
-          "changePct": -94.7,
-          "volume": 1.5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ltYnVlZENhdGFseXN0Iiwic2NhbGUiOjF9XQ/cce071aa45/ImbuedCatalyst.png",
-          "divineValue": 0.0001607717041800643
-        },
-        {
-          "id": "instilling-orb",
-          "name": "Instilling Orb",
-          "value": 0.2054,
-          "unit": "chaos",
-          "changePct": -58.93,
-          "volume": 3.83,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza0luamVjdG9yIiwic2NhbGUiOjF9XQ/efc518b1be/FlaskInjector.png",
-          "divineValue": 0.0002641800643086817
-        },
-        {
-          "id": "intrinsic-catalyst",
-          "name": "Intrinsic Catalyst",
-          "value": 0.5603,
-          "unit": "chaos",
-          "changePct": -95.08,
-          "volume": 99.17,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ludHJpbnNpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/cea67fbce2/IntrinsicCatalyst.png",
-          "divineValue": 0.0007206430868167202
-        },
-        {
-          "id": "jewellers",
-          "name": "Jeweller's Orb",
-          "value": 0.07775,
-          "unit": "chaos",
-          "changePct": -30,
-          "volume": 129.6,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwic2NhbGUiOjF9XQ/ba411ff58a/CurrencyRerollSocketNumbers.png",
-          "divineValue": 0.0001
-        },
-        {
-          "id": "lesser-eldritch-ember",
-          "name": "Lesser Eldritch Ember",
-          "value": 0.4724,
-          "unit": "chaos",
-          "changePct": 4.88,
-          "volume": 15.67,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsxIiwic2NhbGUiOjF9XQ/c7df0e0316/CleansingFireOrbRank1.png",
-          "divineValue": 0.000607588424437299
-        },
-        {
-          "id": "lesser-eldritch-ichor",
-          "name": "Lesser Eldritch Ichor",
-          "value": 0.4824,
-          "unit": "chaos",
-          "changePct": -35.69,
-          "volume": 6.83,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazEiLCJzY2FsZSI6MX1d/70e5e53590/TangleOrbRank1.png",
-          "divineValue": 0.0006204501607717041
-        },
-        {
-          "id": "mavens-chisel-of-avarice",
-          "name": "Maven's Chisel of Avarice",
-          "value": 1555,
-          "unit": "chaos",
-          "changePct": 12.94,
-          "volume": 4665,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw0Iiwic2NhbGUiOjF9XQ/d878502dc7/MavenChisel4.png",
-          "divineValue": 2
-        },
-        {
-          "id": "mavens-chisel-of-threads",
-          "name": "Maven's Chisel of Threads",
-          "value": 10,
-          "unit": "chaos",
-          "changePct": -53.13,
-          "volume": 11.67,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwzIiwic2NhbGUiOjF9XQ/a7a9ac8f01/MavenChisel3.png",
-          "divineValue": 0.012861736334405145
-        },
-        {
-          "id": "orb-of-conflict",
-          "name": "Orb of Conflict",
-          "value": 1681,
-          "unit": "chaos",
-          "changePct": 24.67,
-          "volume": 31098,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29uZmxpY3RPcmJSYW5rMSIsInNjYWxlIjoxfV0/7e02c990fc/ConflictOrbRank1.png",
-          "divineValue": 2.162057877813505
-        },
-        {
-          "id": "orb-of-remembrance",
-          "name": "Orb of Remembrance",
-          "value": 201,
-          "unit": "chaos",
-          "changePct": -1.91,
-          "volume": 33.5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMSIsInNjYWxlIjoxfV0/c91033d1be/ZanaPinnacleOrb1.png",
-          "divineValue": 0.2585209003215434
-        },
-        {
-          "id": "orb-of-unmaking",
-          "name": "Orb of Unmaking",
-          "value": 2,
-          "unit": "chaos",
-          "changePct": 5.38,
-          "volume": 75,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVncmV0T3JiIiwic2NhbGUiOjF9XQ/beae1b00c7/RegretOrb.png",
-          "divineValue": 0.002572347266881029
-        },
-        {
-          "id": "primal-lifeforce",
-          "name": "Primal Crystallised Lifeforce",
-          "value": 0.2215,
-          "unit": "chaos",
-          "changePct": -13.03,
-          "volume": 79041,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/c498cdfd7f/PrimalLifeforce.png",
-          "divineValue": 0.000284887459807074
-        },
-        {
-          "id": "regal",
-          "name": "Regal Orb",
-          "value": 0.4078,
-          "unit": "chaos",
-          "changePct": -72.81,
-          "volume": 48.67,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJzY2FsZSI6MX1d/0ded706f57/CurrencyUpgradeMagicToRare.png",
-          "divineValue": 0.0005245016077170418
-        },
-        {
-          "id": "regret",
-          "name": "Orb of Regret",
-          "value": 0.7002,
-          "unit": "chaos",
-          "changePct": -81.65,
-          "volume": 211,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJzY2FsZSI6MX1d/32d499f562/CurrencyPassiveSkillRefund.png",
-          "divineValue": 0.0009005787781350483
-        },
-        {
-          "id": "sacred-lifeforce",
-          "name": "Sacred Crystallised Lifeforce",
-          "value": 194.4,
-          "unit": "chaos",
-          "changePct": -16.86,
-          "volume": 2980,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9TYWNyZWRMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/edfba3c893/SacredLifeforce.png",
-          "divineValue": 0.25003215434083603
-        },
-        {
-          "id": "sandswept-lifeforce",
-          "name": "Crystallised Rancour",
-          "value": 518.3,
-          "unit": "chaos",
-          "changePct": 118.2,
-          "volume": 4924,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9GYXJpZHVuTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/8852b4c459/FaridunLifeforce.png",
-          "divineValue": 0.6666237942122186
-        },
-        {
-          "id": "scour",
-          "name": "Orb of Scouring",
-          "value": 1.09,
-          "unit": "chaos",
-          "changePct": -36.51,
-          "volume": 1944,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJzY2FsZSI6MX1d/a0981d67fe/CurrencyConvertToNormal.png",
-          "divineValue": 0.001401929260450161
-        },
-        {
-          "id": "scrap",
-          "name": "Armourer's Scrap",
-          "value": 0.5,
-          "unit": "chaos",
-          "changePct": -50,
-          "volume": 1.67,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5Iiwic2NhbGUiOjF9XQ/fc4e26afbc/CurrencyArmourQuality.png",
-          "divineValue": 0.0006430868167202572
-        },
-        {
-          "id": "shapers-exalted-orb",
-          "name": "Shaper's Exalted Orb",
-          "value": 294.2,
-          "unit": "chaos",
-          "changePct": -5.92,
-          "volume": 1814,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvU2hhcGVyRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/a8cac8676e/ShaperExaltedOrb.png",
-          "divineValue": 0.3783922829581993
-        },
-        {
-          "id": "tainted-exalted-orb",
-          "name": "Tainted Exalted Orb",
-          "value": 3031,
-          "unit": "chaos",
-          "changePct": 211.8,
-          "volume": 376287,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/68a0ea3020/HellscapeExaltedOrb.png",
-          "divineValue": 3.8983922829581994
-        },
-        {
-          "id": "tainted-orb-of-fusing",
-          "name": "Tainted Orb of Fusing",
-          "value": 77.75,
-          "unit": "chaos",
-          "changePct": -20,
-          "volume": 1296,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU9yYk9mRnVzaW5nIiwic2NhbGUiOjF9XQ/845f3c20ed/HellscapeOrbOfFusing.png",
-          "divineValue": 0.1
-        },
-        {
-          "id": "tempering-catalyst",
-          "name": "Tempering Catalyst",
-          "value": 28.79,
-          "unit": "chaos",
-          "changePct": 36.05,
-          "volume": 129.6,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RlbXBlcmluZ0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/6bf69c356e/TemperingCatalyst.png",
-          "divineValue": 0.037028938906752414
-        },
-        {
-          "id": "turbulent-catalyst",
-          "name": "Turbulent Catalyst",
-          "value": 0.1,
-          "unit": "chaos",
-          "changePct": -98.61,
-          "volume": 0.5,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png",
-          "divineValue": 0.00012861736334405147
-        },
-        {
-          "id": "vivid-lifeforce",
-          "name": "Vivid Crystallised Lifeforce",
-          "value": 0.2142,
-          "unit": "chaos",
-          "changePct": -14.16,
-          "volume": 118691,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInNjYWxlIjoxfV0/a355b8a5a2/VividLifeforce.png",
-          "divineValue": 0.0002754983922829582
-        },
-        {
-          "id": "wild-lifeforce",
-          "name": "Wild Crystallised Lifeforce",
-          "value": 0.2199,
-          "unit": "chaos",
-          "changePct": -18.66,
-          "volume": 62585,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/e3d0b372b0/WildLifeforce.png",
-          "divineValue": 0.0002828295819935691
-        },
-        {
-          "id": "chrome",
-          "name": "Chromatic Orb",
-          "value": 2.74,
-          "unit": "chaos",
-          "changePct": 15.78,
-          "volume": 37188,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwic2NhbGUiOjF9XQ/19c8ddae20/CurrencyRerollSocketColours.png",
-          "divineValue": 0.0035241157556270097
-        },
-        {
-          "id": "cluster-fog",
-          "name": "Refracting Fog",
-          "value": 820.6,
-          "unit": "chaos",
-          "changePct": 5.45,
-          "volume": 2462,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0iLCJzY2FsZSI6MX1d/e343b7ca20/Delirium.png",
-          "divineValue": 1.055434083601286
-        },
-        {
-          "id": "crusaders-exalted-orb",
-          "name": "Crusader's Exalted Orb",
-          "value": 1555,
-          "unit": "chaos",
-          "changePct": 166.7,
-          "volume": 518.3,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9DcnVzYWRlck9yYiIsInNjYWxlIjoxfV0/8b48230188/CrusaderOrb.png",
-          "divineValue": 2
-        },
-        {
-          "id": "awakeners-orb",
-          "name": "Awakener's Orb",
-          "value": 1672,
-          "unit": "chaos",
-          "changePct": -13.13,
-          "volume": 5572,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVHJhbnNmZXJPcmIiLCJzY2FsZSI6MX1d/f3b1c1566f/TransferOrb.png",
-          "divineValue": 2.1504823151125403
+          "volume": 63.5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJzY2FsZSI6MX1d/59e57027e5/CurrencyFlaskQuality.png",
+          "divineValue": 0.0038895371450797358
         },
         {
           "id": "chance",
           "name": "Orb of Chance",
-          "value": 0.4859,
+          "value": 0.4818,
           "unit": "chaos",
-          "changePct": 150,
-          "volume": 129.6,
+          "changePct": 177.6,
+          "volume": 128.6,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJzY2FsZSI6MX1d/a3f9bf0917/CurrencyUpgradeRandomly.png",
-          "divineValue": 0.000624951768488746
+          "divineValue": 0.0006246596654998056
         },
         {
-          "id": "elders-exalted-orb",
-          "name": "Elder's Exalted Orb",
-          "value": 259.2,
+          "id": "eldritch-chaos-orb",
+          "name": "Eldritch Chaos Orb",
+          "value": 153.7,
           "unit": "chaos",
-          "changePct": -33.33,
-          "volume": 129.6,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvRWxkZXJFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/06f31a048c/ElderExaltedOrb.png",
-          "divineValue": 0.3333762057877813
+          "changePct": 3.39,
+          "volume": 7328,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hDaGFvc09yYiIsInNjYWxlIjoxfV0/98091fc653/EldritchChaosOrb.png",
+          "divineValue": 0.19927395306625179
+        },
+        {
+          "id": "eldritch-exalted-orb",
+          "name": "Eldritch Exalted Orb",
+          "value": 25.97,
+          "unit": "chaos",
+          "changePct": 17.85,
+          "volume": 1286,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/2da131e652/EldritchExaltedOrb.png",
+          "divineValue": 0.03367042655257358
+        },
+        {
+          "id": "eldritch-orb-of-annulment",
+          "name": "Eldritch Orb of Annulment",
+          "value": 110.8,
+          "unit": "chaos",
+          "changePct": 4.93,
+          "volume": 3600,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hBbm51bG1lbnRPcmIiLCJzY2FsZSI6MX1d/b58add03eb/EldritchAnnulmentOrb.png",
+          "divineValue": 0.14365357189161157
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted Orb",
+          "value": 4.39,
+          "unit": "chaos",
+          "changePct": 25.66,
+          "volume": 7070,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
+          "divineValue": 0.005691689355633346
+        },
+        {
+          "id": "fertile-catalyst",
+          "name": "Fertile Catalyst",
+          "value": 50.09,
+          "unit": "chaos",
+          "changePct": 11.76,
+          "volume": 642.8,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ZlcnRpbGVDYXRhbHlzdCIsInNjYWxlIjoxfV0/74603722ac/FertileCatalyst.png",
+          "divineValue": 0.06494230519901466
+        },
+        {
+          "id": "fracturing-shard",
+          "name": "Fracturing Shard",
+          "value": 100,
+          "unit": "chaos",
+          "changePct": 81.82,
+          "volume": 33.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYlNoYXJkIiwic2NhbGUiOjF9XQ/34fdc6a813/FracturingOrbShard.png",
+          "divineValue": 0.12965123816932453
+        },
+        {
+          "id": "fusing",
+          "name": "Orb of Fusing",
+          "value": 0.3824,
+          "unit": "chaos",
+          "changePct": -16.37,
+          "volume": 1028,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInNjYWxlIjoxfV0/c5e1959880/CurrencyRerollSocketLinks.png",
+          "divineValue": 0.000495786334759497
+        },
+        {
+          "id": "grand-eldritch-ember",
+          "name": "Grand Eldritch Ember",
+          "value": 28.39,
+          "unit": "chaos",
+          "changePct": -4.24,
+          "volume": 4628,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmszIiwic2NhbGUiOjF9XQ/0486f1ac82/CleansingFireOrbRank3.png",
+          "divineValue": 0.036807986516271235
+        },
+        {
+          "id": "grand-eldritch-ichor",
+          "name": "Grand Eldritch Ichor",
+          "value": 8.56,
+          "unit": "chaos",
+          "changePct": 17.28,
+          "volume": 1028,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazMiLCJzY2FsZSI6MX1d/199f3b36f3/TangleOrbRank3.png",
+          "divineValue": 0.01109814598729418
+        },
+        {
+          "id": "greater-eldritch-ember",
+          "name": "Greater Eldritch Ember",
+          "value": 6.17,
+          "unit": "chaos",
+          "changePct": -5.92,
+          "volume": 385.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsyIiwic2NhbGUiOjF9XQ/698817b93d/CleansingFireOrbRank2.png",
+          "divineValue": 0.007999481395047322
+        },
+        {
+          "id": "greater-eldritch-ichor",
+          "name": "Greater Eldritch Ichor",
+          "value": 4,
+          "unit": "chaos",
+          "changePct": 0,
+          "volume": 106.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazIiLCJzY2FsZSI6MX1d/689d1897c7/TangleOrbRank2.png",
+          "divineValue": 0.005186049526772981
+        },
+        {
+          "id": "instilling-orb",
+          "name": "Instilling Orb",
+          "value": 0.2,
+          "unit": "chaos",
+          "changePct": -60,
+          "volume": 1.83,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza0luamVjdG9yIiwic2NhbGUiOjF9XQ/efc518b1be/FlaskInjector.png",
+          "divineValue": 0.00025930247633864907
+        },
+        {
+          "id": "intrinsic-catalyst",
+          "name": "Intrinsic Catalyst",
+          "value": 2.08,
+          "unit": "chaos",
+          "changePct": -81.61,
+          "volume": 103.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ludHJpbnNpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/cea67fbce2/IntrinsicCatalyst.png",
+          "divineValue": 0.00269674575392195
+        },
+        {
+          "id": "jewellers",
+          "name": "Jeweller's Orb",
+          "value": 0.01038,
+          "unit": "chaos",
+          "changePct": -82.4,
+          "volume": 21.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwic2NhbGUiOjF9XQ/ba411ff58a/CurrencyRerollSocketNumbers.png",
+          "divineValue": 0.000013457798521975886
+        },
+        {
+          "id": "lesser-eldritch-ember",
+          "name": "Lesser Eldritch Ember",
+          "value": 0.7713,
+          "unit": "chaos",
+          "changePct": -29.8,
+          "volume": 128.6,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsxIiwic2NhbGUiOjF9XQ/c7df0e0316/CleansingFireOrbRank1.png",
+          "divineValue": 0.001
+        },
+        {
+          "id": "lesser-eldritch-ichor",
+          "name": "Lesser Eldritch Ichor",
+          "value": 0.4732,
+          "unit": "chaos",
+          "changePct": -28.16,
+          "volume": 17.67,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazEiLCJzY2FsZSI6MX1d/70e5e53590/TangleOrbRank1.png",
+          "divineValue": 0.0006135096590172437
+        },
+        {
+          "id": "orb-of-conflict",
+          "name": "Orb of Conflict",
+          "value": 1762,
+          "unit": "chaos",
+          "changePct": 6.99,
+          "volume": 23783,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29uZmxpY3RPcmJSYW5rMSIsInNjYWxlIjoxfV0/7e02c990fc/ConflictOrbRank1.png",
+          "divineValue": 2.284454816543498
+        },
+        {
+          "id": "orb-of-remembrance",
+          "name": "Orb of Remembrance",
+          "value": 514.2,
+          "unit": "chaos",
+          "changePct": -20.79,
+          "volume": 514.2,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMSIsInNjYWxlIjoxfV0/c91033d1be/ZanaPinnacleOrb1.png",
+          "divineValue": 0.6666666666666667
+        },
+        {
+          "id": "orb-of-unmaking",
+          "name": "Orb of Unmaking",
+          "value": 1.1,
+          "unit": "chaos",
+          "changePct": -27.14,
+          "volume": 514.2,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVncmV0T3JiIiwic2NhbGUiOjF9XQ/beae1b00c7/RegretOrb.png",
+          "divineValue": 0.00142616361986257
+        },
+        {
+          "id": "primal-lifeforce",
+          "name": "Primal Crystallised Lifeforce",
+          "value": 0.2329,
+          "unit": "chaos",
+          "changePct": -18.01,
+          "volume": 204144,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/c498cdfd7f/PrimalLifeforce.png",
+          "divineValue": 0.0003019577336963568
+        },
+        {
+          "id": "regal",
+          "name": "Regal Orb",
+          "value": 0.9392,
+          "unit": "chaos",
+          "changePct": -53.37,
+          "volume": 411.8,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJzY2FsZSI6MX1d/0ded706f57/CurrencyUpgradeMagicToRare.png",
+          "divineValue": 0.001217684428886296
+        },
+        {
+          "id": "regret",
+          "name": "Orb of Regret",
+          "value": 1.66,
+          "unit": "chaos",
+          "changePct": -2.58,
+          "volume": 1414,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJzY2FsZSI6MX1d/32d499f562/CurrencyPassiveSkillRefund.png",
+          "divineValue": 0.002152210553610787
+        },
+        {
+          "id": "sacred-lifeforce",
+          "name": "Sacred Crystallised Lifeforce",
+          "value": 257.1,
+          "unit": "chaos",
+          "changePct": 3.23,
+          "volume": 385.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9TYWNyZWRMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/edfba3c893/SacredLifeforce.png",
+          "divineValue": 0.33333333333333337
+        },
+        {
+          "id": "sandswept-lifeforce",
+          "name": "Crystallised Rancour",
+          "value": 489.5,
+          "unit": "chaos",
+          "changePct": 90.38,
+          "volume": 4242,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9GYXJpZHVuTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/8852b4c459/FaridunLifeforce.png",
+          "divineValue": 0.6346428108388436
+        },
+        {
+          "id": "scour",
+          "name": "Orb of Scouring",
+          "value": 1.66,
+          "unit": "chaos",
+          "changePct": -7.77,
+          "volume": 2314,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJzY2FsZSI6MX1d/a0981d67fe/CurrencyConvertToNormal.png",
+          "divineValue": 0.002152210553610787
+        },
+        {
+          "id": "scrap",
+          "name": "Armourer's Scrap",
+          "value": 0.06983,
+          "unit": "chaos",
+          "changePct": -86.03,
+          "volume": 41.67,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5Iiwic2NhbGUiOjF9XQ/fc4e26afbc/CurrencyArmourQuality.png",
+          "divineValue": 0.00009053545961363932
+        },
+        {
+          "id": "tainted-orb-of-fusing",
+          "name": "Tainted Orb of Fusing",
+          "value": 10,
+          "unit": "chaos",
+          "changePct": -50.65,
+          "volume": 5,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU9yYk9mRnVzaW5nIiwic2NhbGUiOjF9XQ/845f3c20ed/HellscapeOrbOfFusing.png",
+          "divineValue": 0.012965123816932453
+        },
+        {
+          "id": "tempering-catalyst",
+          "name": "Tempering Catalyst",
+          "value": 35.06,
+          "unit": "chaos",
+          "changePct": 63.64,
+          "volume": 128.6,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RlbXBlcmluZ0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/6bf69c356e/TemperingCatalyst.png",
+          "divineValue": 0.04545572410216518
+        },
+        {
+          "id": "turbulent-catalyst",
+          "name": "Turbulent Catalyst",
+          "value": 5,
+          "unit": "chaos",
+          "changePct": 0,
+          "volume": 45.83,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png",
+          "divineValue": 0.006482561908466226
+        },
+        {
+          "id": "vivid-lifeforce",
+          "name": "Vivid Crystallised Lifeforce",
+          "value": 0.2121,
+          "unit": "chaos",
+          "changePct": -21.79,
+          "volume": 149894,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInNjYWxlIjoxfV0/a355b8a5a2/VividLifeforce.png",
+          "divineValue": 0.0002749902761571373
+        },
+        {
+          "id": "wild-lifeforce",
+          "name": "Wild Crystallised Lifeforce",
+          "value": 0.2212,
+          "unit": "chaos",
+          "changePct": -26.28,
+          "volume": 133311,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwic2NhbGUiOjF9XQ/e3d0b372b0/WildLifeforce.png",
+          "divineValue": 0.00028678853883054583
+        },
+        {
+          "id": "chrome",
+          "name": "Chromatic Orb",
+          "value": 3.44,
+          "unit": "chaos",
+          "changePct": 37.43,
+          "volume": 14527,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwic2NhbGUiOjF9XQ/19c8ddae20/CurrencyRerollSocketColours.png",
+          "divineValue": 0.004460002593024763
+        },
+        {
+          "id": "cluster-fog",
+          "name": "Refracting Fog",
+          "value": 952.4,
+          "unit": "chaos",
+          "changePct": 6.18,
+          "volume": 15555,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsaXJpdW0iLCJzY2FsZSI6MX1d/e343b7ca20/Delirium.png",
+          "divineValue": 1.2347983923246468
+        },
+        {
+          "id": "crusaders-exalted-orb",
+          "name": "Crusader's Exalted Orb",
+          "value": 1350,
+          "unit": "chaos",
+          "changePct": 110,
+          "volume": 899.9,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9DcnVzYWRlck9yYiIsInNjYWxlIjoxfV0/8b48230188/CrusaderOrb.png",
+          "divineValue": 1.750291715285881
+        },
+        {
+          "id": "dextral-catalyst",
+          "name": "Dextral Catalyst",
+          "value": 1450,
+          "unit": "chaos",
+          "changePct": -24.8,
+          "volume": 12084,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1F1YWxpdHlTdWZmaXhDYXRhbHlzdCIsInNjYWxlIjoxfV0/e38f82e21d/QualitySuffixCatalyst.png",
+          "divineValue": 1.8799429534552057
+        },
+        {
+          "id": "awakeners-orb",
+          "name": "Awakener's Orb",
+          "value": 1653,
+          "unit": "chaos",
+          "changePct": -13.46,
+          "volume": 1928,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVHJhbnNmZXJPcmIiLCJzY2FsZSI6MX1d/f3b1c1566f/TransferOrb.png",
+          "divineValue": 2.1431349669389346
         },
         {
           "id": "fracturing-orb",
           "name": "Fracturing Orb",
-          "value": 2265,
+          "value": 2202,
           "unit": "chaos",
-          "changePct": -8.15,
-          "volume": 8682,
+          "changePct": -9.6,
+          "volume": 37795,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYkNvbWJpbmVkIiwic2NhbGUiOjF9XQ/3fb18e8a5b/FracturingOrbCombined.png",
-          "divineValue": 2.9131832797427655
+          "divineValue": 2.854920264488526
         },
         {
           "id": "hinekoras-lock",
           "name": "Hinekora's Lock",
-          "value": 331972,
+          "value": 324910,
           "unit": "chaos",
-          "changePct": -0.8,
-          "volume": 55329,
+          "changePct": -1.33,
+          "volume": 920577,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGluZWtvcmFzTG9jayIsInNjYWxlIjoxfV0/b188026e7f/HinekorasLock.png",
-          "divineValue": 426.97363344051445
+          "divineValue": 421.2498379359523
+        },
+        {
+          "id": "mavens-chisel-of-avarice",
+          "name": "Maven's Chisel of Avarice",
+          "value": 1500,
+          "unit": "chaos",
+          "changePct": 23.33,
+          "volume": 67234,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw0Iiwic2NhbGUiOjF9XQ/d878502dc7/MavenChisel4.png",
+          "divineValue": 1.9447685725398678
+        },
+        {
+          "id": "redeemers-exalted-orb",
+          "name": "Redeemer's Exalted Orb",
+          "value": 578.5,
+          "unit": "chaos",
+          "changePct": -25,
+          "volume": 385.7,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9FeXJpZU9yYiIsInNjYWxlIjoxfV0/8ec9b52d65/EyrieOrb.png",
+          "divineValue": 0.7500324128095424
         },
         {
           "id": "reflecting-mist",
           "name": "Reflecting Mist",
-          "value": 3739,
+          "value": 3085,
           "unit": "chaos",
-          "changePct": 20.24,
-          "volume": 13087,
+          "changePct": -10.49,
+          "volume": 514.2,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVmbGVjdGl2ZU1pc3QiLCJzY2FsZSI6MX1d/26956f795e/ReflectiveMist.png",
-          "divineValue": 4.809003215434084
+          "divineValue": 3.9997406975236616
         },
         {
           "id": "soul-core-of-finesse",
           "name": "Soul Core of Finesse",
-          "value": 2603,
+          "value": 2571,
           "unit": "chaos",
-          "changePct": 12.54,
-          "volume": 9977,
+          "changePct": 11.11,
+          "volume": 15427,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY0RleHRlcml0eSIsInNjYWxlIjoxfV0/2729235e41/SoulCoreGenericDexterity.png",
-          "divineValue": 3.347909967845659
+          "divineValue": 3.3333333333333335
         },
         {
           "id": "soul-core-of-instability",
           "name": "Soul Core of Instability",
-          "value": 1555,
+          "value": 1157,
           "unit": "chaos",
-          "changePct": 4.3,
-          "volume": 259.2,
+          "changePct": -18.18,
+          "volume": 385.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpYyIsInNjYWxlIjoxfV0/df392887b5/SoulCoreGeneric.png",
-          "divineValue": 2
+          "divineValue": 1.5000648256190847
         },
         {
           "id": "soul-core-of-might",
           "name": "Soul Core of Might",
-          "value": 3110,
+          "value": 3085,
           "unit": "chaos",
-          "changePct": 0.12,
-          "volume": 518.3,
+          "changePct": 0,
+          "volume": 8742,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY1N0cmVuZ3RoIiwic2NhbGUiOjF9XQ/ec0c904c58/SoulCoreGenericStrength.png",
-          "divineValue": 4
+          "divineValue": 3.9997406975236616
         },
         {
           "id": "veiled-exalted-orb",
           "name": "Veiled Exalted Orb",
-          "value": 118.5,
+          "value": 171.4,
           "unit": "chaos",
-          "changePct": -14.74,
-          "volume": 21121,
+          "changePct": 18.48,
+          "volume": 771.3,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/976e8acb0b/VeiledExaltedOrb.png",
-          "divineValue": 0.15241157556270096
+          "divineValue": 0.22222222222222224
         },
         {
           "id": "exceptional-eldritch-ember",
           "name": "Exceptional Eldritch Ember",
-          "value": 1423,
+          "value": 1452,
           "unit": "chaos",
-          "changePct": 20.93,
-          "volume": 13994,
+          "changePct": 22.83,
+          "volume": 12341,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbms0Iiwic2NhbGUiOjF9XQ/c2c828fa16/CleansingFireOrbRank4.png",
-          "divineValue": 1.8302250803858522
+          "divineValue": 1.8825359782185922
         },
         {
           "id": "exceptional-eldritch-ichor",
           "name": "Exceptional Eldritch Ichor",
-          "value": 1041,
+          "value": 1102,
           "unit": "chaos",
-          "changePct": -3.98,
-          "volume": 22546,
+          "changePct": -17.23,
+          "volume": 1286,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazQiLCJzY2FsZSI6MX1d/dcf73ecd8e/TangleOrbRank4.png",
-          "divineValue": 1.3389067524115756
+          "divineValue": 1.4287566446259563
         },
         {
           "id": "foulborn-exalted-orb",
           "name": "Foulborn Exalted Orb",
-          "value": 268.6,
+          "value": 831,
           "unit": "chaos",
-          "changePct": 25.72,
-          "volume": 19695,
+          "changePct": 240.1,
+          "volume": 107343,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkV4YWx0ZWQiLCJzY2FsZSI6MX1d/e2146eb9af/FoulbornExalted.png",
-          "divineValue": 0.3454662379421222
+          "divineValue": 1.0774017891870868
         },
         {
           "id": "foulborn-orb-of-augmentation",
           "name": "Foulborn Orb of Augmentation",
-          "value": 16.9,
+          "value": 16.77,
           "unit": "chaos",
-          "changePct": 20.65,
-          "volume": 259.2,
+          "changePct": 20.64,
+          "volume": 128.6,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2hheXVsYS9Gb3VsYm9ybkF1Z21lbnRhdGlvbiIsInNjYWxlIjoxfV0/44a866f879/FoulbornAugmentation.png",
-          "divineValue": 0.02173633440514469
+          "divineValue": 0.021742512640995724
         },
         {
           "id": "gcp",
           "name": "Gemcutter's Prism",
-          "value": 9.38,
+          "value": 10.46,
           "unit": "chaos",
-          "changePct": -10.37,
-          "volume": 5183,
+          "changePct": -3.2,
+          "volume": 7199,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lHZW1RdWFsaXR5Iiwic2NhbGUiOjF9XQ/dbe9678a28/CurrencyGemQuality.png",
-          "divineValue": 0.012064308681672027
+          "divineValue": 0.013561519512511347
         },
         {
           "id": "hunters-exalted-orb",
           "name": "Hunter's Exalted Orb",
-          "value": 200,
+          "value": 1543,
           "unit": "chaos",
-          "changePct": 566.7,
-          "volume": 133.3,
+          "changePct": 16.79,
+          "volume": 257.1,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9CYXNpbGlza09yYiIsInNjYWxlIjoxfV0/cd2131d564/BasiliskOrb.png",
-          "divineValue": 0.2572347266881029
-        },
-        {
-          "id": "mavens-chisel-of-divination",
-          "name": "Maven's Chisel of Divination",
-          "value": 77.75,
-          "unit": "chaos",
-          "changePct": 0,
-          "volume": 388.7,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWw1Iiwic2NhbGUiOjF9XQ/ff3e7f02eb/MavenChisel5.png",
-          "divineValue": 0.1
+          "divineValue": 2.0005186049526773
         },
         {
           "id": "mavens-chisel-of-procurement",
           "name": "Maven's Chisel of Procurement",
-          "value": 129.6,
+          "value": 93.24,
           "unit": "chaos",
-          "changePct": 32.39,
-          "volume": 2851,
+          "changePct": 4.06,
+          "volume": 1414,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwxIiwic2NhbGUiOjF9XQ/a21d7d73da/MavenChisel1.png",
-          "divineValue": 0.16668810289389066
+          "divineValue": 0.12088681446907817
         },
         {
           "id": "mavens-chisel-of-proliferation",
           "name": "Maven's Chisel of Proliferation",
-          "value": 194.4,
+          "value": 257.1,
           "unit": "chaos",
-          "changePct": -25,
-          "volume": 1037,
+          "changePct": 40,
+          "volume": 385.7,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5DaGlzZWwyIiwic2NhbGUiOjF9XQ/bb82bb4150/MavenChisel2.png",
-          "divineValue": 0.25003215434083603
+          "divineValue": 0.33333333333333337
         },
         {
           "id": "mavens-orb",
           "name": "Orb of Dominance",
-          "value": 5053,
+          "value": 5245,
           "unit": "chaos",
-          "changePct": 5.98,
-          "volume": 13476,
+          "changePct": 6.25,
+          "volume": 34967,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5PcmIiLCJzY2FsZSI6MX1d/f307d80bfd/MavenOrb.png",
-          "divineValue": 6.499035369774919
+          "divineValue": 6.800207441981072
         },
         {
           "id": "mirror",
           "name": "Mirror of Kalandra",
-          "value": 1336590,
+          "value": 1320574,
           "unit": "chaos",
-          "changePct": 0.23,
-          "volume": 10469957,
+          "changePct": -0.43,
+          "volume": 10564589,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lEdXBsaWNhdGUiLCJzY2FsZSI6MX1d/8d7fea29d1/CurrencyDuplicate.png",
-          "divineValue": 1719.0868167202573
+          "divineValue": 1712.1405419421756
         },
         {
           "id": "mirror-shard",
           "name": "Mirror Shard",
-          "value": 66343,
+          "value": 64791,
           "unit": "chaos",
-          "changePct": -8.41,
-          "volume": 33171,
+          "changePct": -10.28,
+          "volume": 10799,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWlycm9yU2hhcmQiLCJzY2FsZSI6MX1d/698183ea2b/MirrorShard.png",
-          "divineValue": 85.32861736334405
+          "divineValue": 84.00233372228705
+        },
+        {
+          "id": "noxious-catalyst",
+          "name": "Noxious Catalyst",
+          "value": 6.12,
+          "unit": "chaos",
+          "changePct": 5.56,
+          "volume": 514.2,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NoYW9zUGh5c2ljYWxDYXRhbHlzdCIsInNjYWxlIjoxfV0/2b886f8343/ChaosPhysicalCatalyst.png",
+          "divineValue": 0.007934655775962661
         },
         {
           "id": "originators-exalted-orb",
           "name": "Originator's Exalted Orb",
-          "value": 98.55,
+          "value": 84.66,
           "unit": "chaos",
-          "changePct": -5.08,
-          "volume": 8163,
+          "changePct": -16.21,
+          "volume": 3471,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvT3JpZ2luYXRvcnNFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/49732248b0/OriginatorsExaltedOrb.png",
-          "divineValue": 0.1267524115755627
+          "divineValue": 0.10976273823415014
         },
         {
           "id": "portal",
           "name": "Portal Scroll",
-          "value": 0.01348,
+          "value": 0.02212,
           "unit": "chaos",
-          "changePct": -95.3,
-          "volume": 6.33,
+          "changePct": -89.64,
+          "volume": 19.17,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQb3J0YWwiLCJzY2FsZSI6MX1d/d92d3478a0/CurrencyPortal.png",
-          "divineValue": 0.000017337620578778138
+          "divineValue": 0.000028678853883054588
         },
         {
           "id": "primordial-exalted-orb",
           "name": "Primordial Exalted Orb",
-          "value": 219.3,
+          "value": 236.4,
           "unit": "chaos",
-          "changePct": 13.68,
-          "volume": 1425,
+          "changePct": -0.4,
+          "volume": 2443,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU3Ryb25naG9sZHMvUHJpbW9yZGlhbEV4YWx0ZWRPcmIiLCJzY2FsZSI6MX1d/e885112ad7/PrimordialExaltedOrb.png",
-          "divineValue": 0.28205787781350483
+          "divineValue": 0.30649552703228317
         },
         {
           "id": "prismatic-catalyst",
           "name": "Prismatic Catalyst",
-          "value": 39.72,
+          "value": 58.43,
           "unit": "chaos",
-          "changePct": -30.29,
-          "volume": 907,
+          "changePct": -13.18,
+          "volume": 642.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1ByaXNtYXRpY0NhdGFseXN0Iiwic2NhbGUiOjF9XQ/1e725fd26d/PrismaticCatalyst.png",
-          "divineValue": 0.051086816720257236
-        },
-        {
-          "id": "rogues-marker",
-          "name": "Rogue's Marker",
-          "value": 0.01196,
-          "unit": "chaos",
-          "changePct": 0,
-          "volume": 12439,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVpc3QvSGVpc3RDb2luQ3VycmVuY3kiLCJzY2FsZSI6MX1d/335e66630d/HeistCoinCurrency.png",
-          "divineValue": 0.000015382636655948554
+          "divineValue": 0.07575521846233632
         },
         {
           "id": "sacred-orb",
           "name": "Sacred Orb",
-          "value": 167.7,
+          "value": 176.8,
           "unit": "chaos",
-          "changePct": -15.13,
-          "volume": 4276,
+          "changePct": 10.08,
+          "volume": 4242,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FjcmVkT3JiIiwic2NhbGUiOjF9XQ/0380fd0dba/SacredOrb.png",
-          "divineValue": 0.21569131832797425
+          "divineValue": 0.22922338908336579
         },
         {
           "id": "sinistral-catalyst",
           "name": "Sinistral Catalyst",
-          "value": 129.6,
+          "value": 116.9,
           "unit": "chaos",
-          "changePct": 47.62,
-          "volume": 129.6,
+          "changePct": -24.24,
+          "volume": 1286,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1F1YWxpdHlQcmVmaXhDYXRhbHlzdCIsInNjYWxlIjoxfV0/0a6b5dfbf8/QualityPrefixCatalyst.png",
-          "divineValue": 0.16668810289389066
+          "divineValue": 0.15156229741994037
         },
         {
           "id": "soul-core-of-intellect",
           "name": "Soul Core of Intellect",
-          "value": 3054,
+          "value": 3085,
           "unit": "chaos",
-          "changePct": -1.79,
-          "volume": 7127,
+          "changePct": 0.41,
+          "volume": 16969,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bGNvcmVzL1NvdWxDb3JlR2VuZXJpY0ludGVsbGlnZW5jZSIsInNjYWxlIjoxfV0/34f9cc2429/SoulCoreGenericIntelligence.png",
-          "divineValue": 3.927974276527331
+          "divineValue": 3.9997406975236616
         },
         {
           "id": "stacked-deck",
           "name": "Stacked Deck",
-          "value": 14.69,
+          "value": 14.41,
           "unit": "chaos",
-          "changePct": 0.09,
-          "volume": 183479,
+          "changePct": -0.01,
+          "volume": 169177,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwic2NhbGUiOjF9XQ/8e83aea79a/Deck.png",
-          "divineValue": 0.018893890675241158
+          "divineValue": 0.018682743420199665
         },
         {
           "id": "tailoring-orb",
           "name": "Tailoring Orb",
-          "value": 3077,
+          "value": 3085,
           "unit": "chaos",
-          "changePct": -8.52,
-          "volume": 182054,
+          "changePct": 0,
+          "volume": 1028,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudFdlYXBvbkN1cnJlbmN5Iiwic2NhbGUiOjF9XQ/d417654a23/DivineEnchantWeaponCurrency.png",
-          "divineValue": 3.957556270096463
+          "divineValue": 3.9997406975236616
         },
         {
           "id": "tainted-armourers-scrap",
           "name": "Tainted Armourer's Scrap",
           "value": 1,
           "unit": "chaos",
-          "changePct": -98.48,
-          "volume": 0.8333,
+          "changePct": -97.93,
+          "volume": 0.6667,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUFybW91cmVyc1NjcmFwIiwic2NhbGUiOjF9XQ/9ee0a10625/HellscapeArmourersScrap.png",
-          "divineValue": 0.0012861736334405145
+          "divineValue": 0.0012965123816932453
         },
         {
           "id": "tainted-catalyst",
           "name": "Tainted Catalyst",
-          "value": 104.3,
+          "value": 150.9,
           "unit": "chaos",
-          "changePct": -41.95,
-          "volume": 2851,
+          "changePct": -1.39,
+          "volume": 4628,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RhaW50ZWRDYXRhbHlzdCIsInNjYWxlIjoxfV0/5ce364bd70/TaintedCatalyst.png",
-          "divineValue": 0.13414790996784565
-        },
-        {
-          "id": "tainted-chaos-orb",
-          "name": "Tainted Chaos Orb",
-          "value": 10,
-          "unit": "chaos",
-          "changePct": -16.67,
-          "volume": 1.67,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUNoYW9zT3JiIiwic2NhbGUiOjF9XQ/64d1f4db99/HellscapeChaosOrb.png",
-          "divineValue": 0.012861736334405145
+          "divineValue": 0.1956437183975107
         },
         {
           "id": "tainted-chromatic-orb",
           "name": "Tainted Chromatic Orb",
-          "value": 21.87,
+          "value": 38.5,
           "unit": "chaos",
-          "changePct": 89.18,
-          "volume": 5442,
+          "changePct": 149.6,
+          "volume": 3985,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUNocm9tYXRpY09yYiIsInNjYWxlIjoxfV0/702d29c7ab/HellscapeChromaticOrb.png",
-          "divineValue": 0.028128617363344054
+          "divineValue": 0.04991572669518994
         },
         {
           "id": "tainted-divine-orb",
           "name": "Volatile Vaal Orb",
-          "value": 3490,
+          "value": 3450,
           "unit": "chaos",
-          "changePct": -7.59,
-          "volume": 51182,
+          "changePct": -2.19,
+          "volume": 20697,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVm9sYXRpbGVWYWFsT3JiIiwic2NhbGUiOjF9XQ/9bcdda2c63/VolatileVaalOrb.png",
-          "divineValue": 4.488745980707395
+          "divineValue": 4.472967716841696
         },
         {
           "id": "tainted-divine-teardrop",
           "name": "Tainted Divine Teardrop",
-          "value": 11662,
+          "value": 9256,
           "unit": "chaos",
-          "changePct": 36.36,
-          "volume": 1944,
+          "changePct": 0,
+          "volume": 10799,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZVRlYXJkcm9wT3JiIiwic2NhbGUiOjF9XQ/0d251b9d52/HellscapeTeardropOrb.png",
-          "divineValue": 14.999356913183279
+          "divineValue": 12.000518604952678
         },
         {
           "id": "tainted-mythic-orb",
           "name": "Tainted Mythic Orb",
-          "value": 43.19,
+          "value": 48.21,
           "unit": "chaos",
-          "changePct": -35.19,
-          "volume": 518.3,
+          "changePct": -28.07,
+          "volume": 257.1,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZU15dGhpY09yYiIsInNjYWxlIjoxfV0/72ba97d1a8/HellscapeMythicOrb.png",
-          "divineValue": 0.055549839228295816
+          "divineValue": 0.06250486192143136
         },
         {
           "id": "tempering-orb",
           "name": "Tempering Orb",
-          "value": 2527,
+          "value": 2700,
           "unit": "chaos",
-          "changePct": 15,
-          "volume": 6738,
+          "changePct": 17.9,
+          "volume": 29696,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudEJvZHlBcm1vdXJDdXJyZW5jeSIsInNjYWxlIjoxfV0/37681eda1c/DivineEnchantBodyArmourCurrency.png",
-          "divineValue": 3.2501607717041803
+          "divineValue": 3.500583430571762
         },
         {
           "id": "transmute",
           "name": "Orb of Transmutation",
-          "value": 0.005,
+          "value": 0.00625,
           "unit": "chaos",
-          "changePct": -10,
-          "volume": 0.8333,
+          "changePct": 148.5,
+          "volume": 0.6667,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9NYWdpYyIsInNjYWxlIjoxfV0/ded9e8ee63/CurrencyUpgradeToMagic.png",
-          "divineValue": 0.000006430868167202572
+          "divineValue": 0.000008103202385582783
         },
         {
           "id": "unstable-catalyst",
           "name": "Unstable Catalyst",
-          "value": 3.06,
+          "value": 37.08,
           "unit": "chaos",
-          "changePct": -69.38,
-          "volume": 8.17,
+          "changePct": -18.27,
+          "volume": 642.8,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NyaXRpY2FsTW9kaWZpZXJDYXRhbHlzdCIsInNjYWxlIjoxfV0/eebe548a38/CriticalModifierCatalyst.png",
-          "divineValue": 0.003935691318327974
+          "divineValue": 0.04807467911318553
         },
         {
           "id": "vaal",
           "name": "Vaal Orb",
-          "value": 1.58,
+          "value": 3,
           "unit": "chaos",
-          "changePct": -9.16,
-          "volume": 907,
+          "changePct": 24.68,
+          "volume": 11570,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lWYWFsIiwic2NhbGUiOjF9XQ/593fe2e22e/CurrencyVaal.png",
-          "divineValue": 0.002032154340836013
+          "divineValue": 0.0038895371450797358
         },
         {
           "id": "veiled-chaos-orb",
           "name": "Veiled Chaos Orb",
-          "value": 194.4,
+          "value": 128.6,
           "unit": "chaos",
-          "changePct": -50,
-          "volume": 388.7,
+          "changePct": -66.67,
+          "volume": 257.1,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkQ2hhb3NPcmIiLCJzY2FsZSI6MX1d/fd913b89d0/VeiledChaosOrb.png",
-          "divineValue": 0.25003215434083603
+          "divineValue": 0.16673149228575132
         },
         {
           "id": "warlords-exalted-orb",
           "name": "Warlord's Exalted Orb",
-          "value": 44,
+          "value": 964.2,
           "unit": "chaos",
-          "changePct": 46.67,
-          "volume": 22,
+          "changePct": 0,
+          "volume": 2571,
           "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9Db25xdWVyb3JPcmIiLCJzY2FsZSI6MX1d/57f0d85951/ConquerorOrb.png",
-          "divineValue": 0.05659163987138264
+          "divineValue": 1.250097238428627
         },
         {
-          "id": "redeemers-exalted-orb",
-          "name": "Redeemer's Exalted Orb",
-          "value": 777.5,
+          "id": "whetstone",
+          "name": "Blacksmith's Whetstone",
+          "value": 0.1162,
           "unit": "chaos",
-          "changePct": 4,
-          "volume": 129.6,
-          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5mbHVlbmNlIEV4YWx0cy9FeXJpZU9yYiIsInNjYWxlIjoxfV0/8ec9b52d65/EyrieOrb.png",
-          "divineValue": 1
+          "changePct": 3.26,
+          "volume": 29.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lXZWFwb25RdWFsaXR5Iiwic2NhbGUiOjF9XQ/c9cd72719e/CurrencyWeaponQuality.png",
+          "divineValue": 0.0001506547387527551
+        },
+        {
+          "id": "wisdom",
+          "name": "Scroll of Wisdom",
+          "value": 0.01245,
+          "unit": "chaos",
+          "changePct": 148.9,
+          "volume": 16.83,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJZGVudGlmaWNhdGlvbiIsInNjYWxlIjoxfV0/c2d03ed3fd/CurrencyIdentification.png",
+          "divineValue": 0.000016141579152080904
+        },
+        {
+          "id": "enkindling-orb",
+          "name": "Enkindling Orb",
+          "value": 0.2,
+          "unit": "chaos",
+          "changePct": -92.89,
+          "volume": 3.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza1BsYXRlIiwic2NhbGUiOjF9XQ/7c1a584a8d/FlaskPlate.png",
+          "divineValue": 0.00025930247633864907
+        },
+        {
+          "id": "elders-exalted-orb",
+          "name": "Elder's Exalted Orb",
+          "value": 192.8,
+          "unit": "chaos",
+          "changePct": -45.45,
+          "volume": 128.6,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvRWxkZXJFeGFsdGVkT3JiIiwic2NhbGUiOjF9XQ/06f31a048c/ElderExaltedOrb.png",
+          "divineValue": 0.2499675871904577
+        },
+        {
+          "id": "shapers-exalted-orb",
+          "name": "Shaper's Exalted Orb",
+          "value": 257.1,
+          "unit": "chaos",
+          "changePct": -30.56,
+          "volume": 128.6,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvU2hhcGVyRXhhbHRlZE9yYiIsInNjYWxlIjoxfV0/a8cac8676e/ShaperExaltedOrb.png",
+          "divineValue": 0.33333333333333337
         }
       ]
     },
     "Hardcore": {
-      "source": "stash",
-      "lines": []
+      "source": "exchange",
+      "lines": [
+        {
+          "id": "chaos",
+          "name": "Chaos Orb",
+          "value": 1,
+          "unit": "chaos",
+          "changePct": 29.78,
+          "volume": 75.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxSYXJlIiwic2NhbGUiOjF9XQ/46a2347805/CurrencyRerollRare.png",
+          "divineValue": 0.004424778761061947
+        },
+        {
+          "id": "divine",
+          "name": "Divine Orb",
+          "value": 226,
+          "unit": "chaos",
+          "changePct": -29.96,
+          "volume": 75.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJzY2FsZSI6MX1d/ec48896769/CurrencyModValues.png",
+          "divineValue": 1
+        },
+        {
+          "id": "primal-lifeforce",
+          "name": "Primal Crystallised Lifeforce",
+          "value": 0.07533,
+          "unit": "chaos",
+          "changePct": 0,
+          "volume": 75.33,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJzY2FsZSI6MX1d/c498cdfd7f/PrimalLifeforce.png",
+          "divineValue": 0.00033331858407079643
+        }
+      ]
     }
   }
 }
